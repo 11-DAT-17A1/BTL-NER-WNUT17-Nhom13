@@ -1,0 +1,9 @@
+**Kết luận Q1 (tự động, mô hình char chính = M1, chốt trước): CÓ.**
+(1) Toàn Dev: M1 − B3 = +10.06 điểm F1 (CI95 [+7.32, +12.90], p=0.001, p_Holm=0.004); khi khớp số tham số (B3pm): +9.50 (CI95 [+6.70, +12.41], p=0.001, p_Holm=0.004).
+(2) Entity all-OOV: ΔF1 = +21.98 [+17.72, +26.35] (p=0.001, p_Holm=0.004). Xem thêm bảng phân tầng (in-vocab, partial-OOV) ở E2 để biết lợi ích tập trung ở đâu.
+(3) So với đặc trưng chính tả thủ công B4: M1 − B4 = +3.10 (CI95 [+1.15, +5.08], p=0.004, p_Holm=0.004) ⇒ char HƠN đặc trưng thủ công.
+(3b) Báo cáo thêm — char-BiLSTM: M2 − B3 = +10.84 (CI95 [+8.10, +13.69], p=0.001); M1 và M2 cùng xu hướng (xem E1b để biết hai mô hình char có khác nhau không).
+(3c) So với B1 (CRF thủ công, đặc trưng tiền/hậu tố 1–4 ký tự; tất định nên CI chỉ phản ánh nhiễu mẫu câu): M1 − B1 = +5.00 (CI95 [+1.88, +8.16], p=0.004); M1 cao hơn B1 ở mọi seed: có.
+(4) Kiểm tra mức seed (bootstrap theo câu coi seed là cố định; ở đây dùng 5 seed/mô hình, Welch): M1−B3 p=0.0000, M1−B3pm p=0.0000, M1−B4 p=0.0113; M1 cao hơn MỌI seed của B3/B3pm/B4: có/có/có. Với n nhỏ, đây chỉ là kiểm tra độ bền chứ không thay cho bootstrap.
+(5) p_Holm hiệu chỉnh cho 4 phép kiểm định chính (1), (1b), (2), (3); các bảng E2 có cột p_holm riêng. Xem E2 (theo loại), E3 (độ bền), E4/E4b (ít dữ liệu, rare/unseen), E5 (cơ chế), E6 (cùng điểm vận hành), E7 (không augmentation) để hoàn thiện câu trả lời.
+Giới hạn: Dev nhỏ và khác miền (YouTube so với Twitter), early-stopping/HPO dùng chính Dev nên điểm Dev lạc quan; kết luận cuối phải được xác nhận trên Test (mục 5.8).

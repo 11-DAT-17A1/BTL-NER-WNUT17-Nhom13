@@ -1,0 +1,7 @@
+,số lỗi (TB/seed),% lỗi
+entity OOV hoàn toàn,402.6,57.8
+viết thường,172.2,24.7
+(không nhóm nào),131.6,18.9
+entity dài,82.6,11.9
+dự đoán thừa,38.4,5.5
+có @/#/URL trong câu,18.4,2.6

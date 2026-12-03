@@ -1,0 +1,5 @@
+Câu chứa ≥1 entity: Train 36% vs Dev 62%; nhãn O: Train 95.0% vs Dev 92.1% ⇒ Dev có mật độ entity cao hơn.
+OOV: 13.7% token Dev nhưng 56.0% token *entity* Dev là OOV; 96.3% lượt entity Dev có surface form chưa từng xuất hiện trong Train.
+Chính tả: P(entity | token viết hoa đầu) = 25% (Train) vs 40% (Dev); token entity viết thường: 11.6% (Train) vs 28.4% (Dev).
+Nhiễu đặc trưng của Twitter (mỗi 1000 token): @mention 31, URL 15, hashtag 13 ở Train; gần như 0 ở Dev (Dev lại có emoji/ký tự ngoài ASCII).
+Token dài hơn MAXC=20 ký tự: Train 1.18% (trong đó 704/742 là URL, đã gộp thành <URL>), Dev 0.04% (0/6 là URL); không kể URL: Train 0.061%, Dev 0.038%; số token *entity* bị cắt ở MAXC: Train 1, Dev 2 ⇒ MAXC=20 chỉ cắt rất ít token ngoài URL.

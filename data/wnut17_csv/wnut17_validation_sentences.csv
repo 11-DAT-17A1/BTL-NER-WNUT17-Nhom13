@@ -1,0 +1,1010 @@
+sentence_id,tokens,tags,tag_ids
+0,Stabilized approach or not ? That ´ s insane and good .,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+1,You should ' ve stayed on Redondo Beach Blvd . you were in the borderlines of Gardena / Compton,O O O O O O B-location I-location I-location O O O O O O O B-location O B-location,0 0 0 0 0 0 7 8 8 0 0 0 0 0 0 0 7 0 7
+2,All I ' ve been doing is BINGE watching Rick and Morty 😂,O O O O O O O O O B-creative-work I-creative-work I-creative-work O,0 0 0 0 0 0 0 0 0 3 4 4 0
+3,wow emma and kaite is so very cute and so funny 😀 😀 😀 😗 😘 i wish im ryan 😭 😭 😭,O B-person O B-person O O O O O O O O O O O O O O O B-person O O O,0 9 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0
+4,THIS IS SO GOOD,O O O O,0 0 0 0
+5,trump is the Kremlin ' s boy,B-person O O O O O O,9 0 0 0 0 0 0
+6,Hobby frog is a savege,B-person I-person O O O,9 10 0 0 0
+7,creepy AF . lol,O O O O,0 0 0 0
+8,These trap came from Taiwan .,O O O O B-location O,0 0 0 0 7 0
+9,"Idiot needs to be punched in the throat , he has no business with a kitten or a baby , a donkey punch to the back of his head is warranted as well , fucking moron !",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+10,Mine is a skin product but I never need any moisturizer or primer in the morning . It ' s called HA 5 . It ' s amazing . Takes my dark circles and puffiness away ! Makeup lays beautiful over it !,O O O O O O O O O O O O O O O O O O O O O B-product I-product O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+11,Had to mute this because she sounds so dumb,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+12,"Warriors looked a little bored , gave a c plus effort and got the win . . . This should be short and sweet .",B-group O O O O O O O O O O O O O O O O O O O O O O O O,5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+13,"Wow smh envy nails are so clean and long , thought they were fake",O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+14,Everyday I ' m more and more thankful that Hillary Clinton will never be president,O O O O O O O O O B-person I-person O O O O,0 0 0 0 0 0 0 0 0 9 10 0 0 0 0
+15,I wo n ' t support for Donald trump if I get 5 likes,O O O O O O O B-person I-person O O O O O,0 0 0 0 0 0 0 9 10 0 0 0 0 0
+16,Ca n ' t watch this nearly enough . . Much love to your lost one < 3,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+17,"I ' m getting a garbage , Kylie minogue feel . . . I love it",O O O O O O O B-person I-person O O O O O O O,0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0
+18,thanks for colors superheroes kids videos ! ) Like learn Colors and Numbers ! ) 💙 💙 💙,O O O O O O O O O B-creative-work I-creative-work I-creative-work I-creative-work O O O O O,0 0 0 0 0 0 0 0 0 3 4 4 4 0 0 0 0 0
+19,12 : 46 is it just me who thought that MaryJs protégé look alike in the audience is a dude ? Sorry if she ain ' t .,O O O O O O O O O O B-creative-work O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20,Watched your video ! Great work ! Thumbs up ! ! ! Welcome to my channel !,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+21,"Kenny , you need to get back to your roots . This is crap . Leave the politics to the politicians and start producing country music again !",B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+22,hhaahaa 😂 😂 martin short great !,O O O B-person I-person O O,0 0 0 9 10 0 0
+23,not a Trump supporter by any meabs but she just sounds like a sore looser . like a middle schooler who got chosen last .,O O B-person O O O O O O O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+24,I love the cute Lil Darth Vader kitten !,O O O O B-person I-person I-person O O,0 0 0 0 9 10 10 0 0
+25,"Feeling to much proud ND happy ki Punjabiya toh zada vadiya koi hiaga nahi , and really the beauty of North is unbeatable as comparison to another one ' s . 😊 😊",O O O O B-location O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+26,""" there ai n ' t no party like a Daily Bumps party "" hahaha that ' s true",O O O O O O O O O O B-creative-work I-creative-work O O O O O O O,0 0 0 0 0 0 0 0 0 0 3 4 0 0 0 0 0 0 0
+27,Damn adapt be looking like the guy in the skittles commercial,O O O O O O O O O B-product O,0 0 0 0 0 0 0 0 0 11 0
+28,"chief thats too harsh ! ! ! ! ! hangwani u see now ! ! ! next time dont rush , KK is going to be happy",O O O O O O O O O B-person O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+29,Pyrion continues his streak as the world ' s worst detective .,B-person O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0
+30,"If Roman made a new channel , I promise , it will get a million subs in a day",O B-person O O O O O O O O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+31,That moment lil wayne get on the hook and i gotta hit mute ! ! 😩 😫,O O B-person I-person O O O O O O O O O O O O O,0 0 9 10 0 0 0 0 0 0 0 0 0 0 0 0 0
+32,Trump ' s a stud,B-person O O O O,9 0 0 0 0
+33,No intent to hurt Cindy . Hope she is okay . That ' s no way to treat a lady .,O O O O B-person O O O O O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+34,Well thank you LoL for making Jinx she made me try this game out . THANK YOU JINX,O O O O O O B-person O O O O O O O O O O B-person,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 9
+35,That rick roll was so good XD,O B-person O O O O O,0 9 0 0 0 0 0
+36,I love the Canadian Pokemon characters 😂 😂 😂,O O O B-location B-creative-work O O O O,0 0 0 7 3 0 0 0 0
+37,Nightwing and black adam,B-person O B-person I-person,9 0 9 10
+38,Why isnt anybody fckin talking that roger the roo is real ! ! Like come on people he is like the biggest evidance that animals are equally adptaple as humans,O O O O O O B-person I-person I-person O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 10 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+39,Good job Officer ! Now let ' s wait for the internet trolls to say it ' s fake or some dumb shit .,O O B-person O O O O O O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+40,I might kill myself . . Just so they can play this at my funeral .,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+41,gotta love that Canon g 7 x focus seeking .,O O O B-product I-product I-product I-product O O O,0 0 0 11 12 12 12 0 0 0
+42,Shaq had me weak 😂 . ( Cough cough so umm you not gon add my name on that list lol ),B-person O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+43,"Jedidiah is beyond irritating . seriously , she literally paraphrases the others or says nothing when it comes to anything trump related",B-person O O O O O O O O O O O O O O O O O O O B-person O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+44,Motherfucke r . A lot of people dont have any phone . But breaking the phones,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+45,Marty Short is the best,B-person I-person O O O,9 10 0 0 0
+46,I ' m here because of Tay . . . am I alone ? Love This song ❤ ✨,O O O O O O B-person O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+47,"The Chinese said "" it can come in , but ca n ' t get out """,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+48,Nothing beats a thick French copper pan with stainless lining . . . . . if All Clad and Demeyere are the Ferrari ' s of pots then a Matfer Bourgeat is a Bugatti,O O O O O O O O O O O O O O O O B-product I-product O B-product O O B-product I-product I-product O O O O B-product I-product O O B-product,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 12 0 11 0 0 11 12 12 0 0 0 0 11 12 0 0 11
+49,Did this come out after twin peaks or was it supposed to be watched before it all kicked off ?,O O O O O B-creative-work I-creative-work O O O O O O O O O O O O O,0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0 0
+50,"Welcome to Oregon from Troutdale ( east portland ) , enjoy our ( few ) nice days right now .",O O B-location O B-location O B-location I-location O O O O O O O O O O O O,0 0 7 0 7 0 7 8 0 0 0 0 0 0 0 0 0 0 0 0
+51,Nifty Gadgets ! Love the light best . Yet I would camp with all of the items . Ax was cool too !,O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+52,Question . How do you have 267 K subs and ZERO VIEWS ? # bots # payforsubs,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+53,can i have fidget spinner my name is called Ahmed and i am go to orchard academy in milton keyons,O O O B-product I-product O O O O B-person O O O O O B-location I-location O B-location I-location,0 0 0 11 12 0 0 0 0 9 0 0 0 0 0 7 8 0 7 8
+54,"when people want a Pure breed they should buy a dog with pedigree . if they dont care then just support a shelter , therr is tons of young dogs and even puppies . . .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+55,Kimmel 2015 ?,B-person O O,9 0 0
+56,"The best part about your videos is the way you present stuff , the video is always well written , the humour makes it even better plus the innovation you put into stuff if brilliant . Great idea with the clear S 8 .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-product I-product O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 12 0
+57,ZWEIBRUCKEN ! I lived there as a kid right before they closed the base .,B-location O O O O O O O O O O O O O O,7 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+58,She probably wo n ' t be playing with emergency doors ever again . Glad she ' s safe though .,O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+59,Done notifications on,O O O,0 0 0
+60,That ' s probably Wendy ' s biggest dream coming true : he confirmed the Fantasy at the hospital story AND answered it all about Mariah hahahahahaha,O O O O B-person O O O O O O O O O O O O O O O O O O O O B-person O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+61,Don muthafuckin Cheadle ladies and gentlemen .,B-person I-person I-person O O O O,9 10 10 0 0 0 0
+62,I looked forever to find the Toyota from your thumbnail in the vlog ! when do I see it ? ! !,O O O O O O B-product O O O O O O O O O O O O O O O,0 0 0 0 0 0 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+63,My cousin is Tyler Boyd . I ' m surprised to see the bengals pickup a wide out first round .,O O O B-person I-person O O O O O O O B-group I-group O O O O O O O,0 0 0 9 10 0 0 0 0 0 0 0 5 6 0 0 0 0 0 0 0
+64,Kids are so brutally honest . Poor Jimmy xD,O O O O O O O B-person O,0 0 0 0 0 0 0 9 0
+65,Ledger > > > > > Every Joker ever,B-person O O O O O O B-person O,9 0 0 0 0 0 0 9 0
+66,I LOVE THIS AJBDUENNDJD,O O O O,0 0 0 0
+67,my cat would not allow me to put him ina pouch . Hed claw the hell outta me !,O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+68,is that Mauro renallo ?,O O B-person I-person O,0 0 9 10 0
+69,my favorite puppy is brown and white too peyton and i have went camping before and GREAT VIDOI,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+70,Casey has officially reached spider-man status .,B-person O O O B-person O O,9 0 0 0 9 0 0
+71,dude that was savage,O O O O,0 0 0 0
+72,Every fucktard is a backyard mechanic dispensing BAD advice,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+73,I just love how he started his audition with Clair de Lune which is my favorite piece !,O O O O O O O O O B-creative-work I-creative-work I-creative-work O O O O O O,0 0 0 0 0 0 0 0 0 3 4 4 0 0 0 0 0 0
+74,So no ones gonna talk about Kane dry humping in the garage before the party . . .,O O O O O O B-person O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+75,"Aw , this is adorable . I especially love the faces Shasta makes every time he ' s told to turn it back on .",O O O O O O O O O O O B-person O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0
+76,This guy ' s smooth AF 😂 👍,O O O O O O O O,0 0 0 0 0 0 0 0
+77,Might as well be deaf . Lab results are falsified to keep doctors out of court . So much for HIPAA Law .,O O O O O O O O O O O O O O O O O O O O B-creative-work I-creative-work O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 4 0
+78,im a minecraft gamer and grian fan so i can say that your house is horroble,O O B-product O O B-person O O O O O O O O O O,0 0 11 0 0 9 0 0 0 0 0 0 0 0 0 0
+79,I really do think Stan Lee is The Watcher and when he passes they will make a subplot about it < 3,O O O O B-person I-person O B-person I-person O O O O O O O O O O O O O,0 0 0 0 9 10 0 9 10 0 0 0 0 0 0 0 0 0 0 0 0 0
+80,WAS THAT ELEKTRA ! ! ! ! !,O O B-person O O O O O,0 0 9 0 0 0 0 0
+81,if i like a style is Evi,O O O O O O B-person,0 0 0 0 0 0 9
+82,Stop singing ! ! ! !,O O O O O O,0 0 0 0 0 0
+83,"without sunil grover show is very borring missing to sunil gover ali askar , chandu",O O O O O O O O O O O B-person I-person O B-person,0 0 0 0 0 0 0 0 0 0 0 9 10 0 9
+84,How can a beam of light moving faster than light NOT transfer any information ?,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+85,In 15 years this audience will be cheering a trump impersonator . People are dumb .,O O O O O O O O O B-person O O O O O O,0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0
+86,did you not try zero latency vr . i have been to the one in australia and its awsome,O O O O B-product I-product I-product O O O O O O O O B-location O O O,0 0 0 0 11 12 12 0 0 0 0 0 0 0 0 7 0 0 0
+87,Is tamina heel or face ? ? ?,O B-person O O O O O O,0 9 0 0 0 0 0 0
+88,"Willies music , the style it ' s amazing how he ' s himself , creative , his own style , his voice , what i really like about Willie Nelson is he ' s himself , i love reabeating it .",B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-person I-person O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0 0 0 0 0
+89,Jar jar binx is a dic #,B-person I-person I-person O O O O,9 10 10 0 0 0 0
+90,With the first lambo the house dont looks so nice ? ? ? ? ? ? Photoshop ? ? ?,O O O O O O O O O O O O O O O O B-product O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0
+91,put a Lamborghini poster on one of his walls,O O B-product O O O O O O,0 0 11 0 0 0 0 0 0
+92,Scotty looks so sad here . So on brand lol i love him,B-person O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0
+93,That was freakin AWESOME !,O O O O O,0 0 0 0 0
+94,salute to sitaram katel and kunjana,O O B-person I-person O B-person,0 0 9 10 0 9
+95,Please tell me that Rift herald still will have that easter egg of if you dance she dances . I love to do that when im jungle and waiting for camps to respawn,O O O O B-product I-product O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+96,Lil Sly- Turn Up Green # NextToBlow,B-person I-person B-creative-work I-creative-work I-creative-work O O,9 10 3 4 4 0 0
+97,Am I the only thinking there for looks do good and wondering where it ' s from lol,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+98,good video Dude . do n ' t listen to the haters,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+99,"Anytime you build a pc with only one gpu , go mini itx .",O O O O O O O O O O O B-product I-product O,0 0 0 0 0 0 0 0 0 0 0 11 12 0
+100,Fake channel !,O O O,0 0 0
+101,"OMG , I ca n ' t believe it ahahahha I bet she was thinking "" Yes , okok . . . kinda cocky tbh "" lol",O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+102,"gonna make damn sure they keep making billions . . . cuz If you keep Vin , Dwayne , Ty , Luda , Jason & Michelle . . . I will keep watching !",O O O O O O O O O O O O O O O B-person O B-person O B-person O B-person O B-person O B-person O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 9 0 9 0 9 0 9 0 9 0 0 0 0 0 0 0 0
+103,Where ' s the Jetta and 350 z . _ .,O O O O B-product O B-product I-product O O O,0 0 0 0 11 0 11 12 0 0 0
+104,"we do n ' t have it in french disney parks : ( Mo ' at is really beautiful like in the movie , she inspires me for a next cosplay-dance dress with led wings",O O O O O O O O B-location I-location I-location O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 7 8 8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+105,its so painful to watch the way Suzanne and Wendy interact . . . .,O O O O O O O B-person O B-person O O O O O,0 0 0 0 0 0 0 9 0 9 0 0 0 0 0
+106,south movies are on the way to become best than Bollywood due to their scripts and action .,O O O O O O O O O O B-location O O O O O O O,0 0 0 0 0 0 0 0 0 0 7 0 0 0 0 0 0 0
+107,""" Hey guys , this is unbox advertisement therapy , today will take a look at an acer that is basically a lenovo yoga laptop "" - wow .",O O O O O O O O O O O O O O O O O B-product O O O O B-corporation B-product I-product O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0 0 1 11 12 0 0 0 0
+108,Good luck to you and Davis with everything ! So exciting and I totally wish I could attend your yard sale I can only imagine all the great things !,O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+109,"One word , Powerful",O O O O,0 0 0 0
+110,Iphone 7 comes with a dongle .,B-product I-product O O O O O,11 12 0 0 0 0 0
+111,# BRINGKEPTOBACK,O O,0 0
+112,Please add feature of offline download in ozee,O O O O O O O B-product,0 0 0 0 0 0 0 11
+113,lol hhay sometimes Beauty ' s mother reminds me of Amos from uZalo,O O O B-person O O O O O O B-person O B-creative-work,0 0 0 9 0 0 0 0 0 0 9 0 3
+114,I loved the GPK : Movie ! ! !,O O O B-creative-work I-creative-work I-creative-work O O O,0 0 0 3 4 4 0 0 0
+115,Come to Ireland again pleeeeease ! Jay & Trish are craving some tra la traaah ah la < 3,O O B-location O O O B-person O B-person O O O O O O O O O O,0 0 7 0 0 0 9 0 9 0 0 0 0 0 0 0 0 0 0
+116,Super bock beer ! ! Great taste 😊,B-product I-product I-product O O O O O,11 12 12 0 0 0 0 0
+117,"I know I ' m late , but one of his favorite channels is ThreadBanger ! !",O O O O O O O O O O O O O O B-creative-work O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0
+118,Ive been waiting for this,O O O O O,0 0 0 0 0
+119,yeah . . Great video it protect us from dangerous slide . s . .,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+120,Great video ! Good comparisons between the ipad and the Ipad pro !,O O O O O O O B-product O O B-product I-product O,0 0 0 0 0 0 0 11 0 0 11 12 0
+121,That bands right up there with Weird Al .,O O O O O O B-person I-person O,0 0 0 0 0 0 9 10 0
+122,Wow smart man,O O O,0 0 0
+123,it s mine 1020 ky,O O O O O,0 0 0 0 0
+124,SUCH HYPE ! ! SO WOW ! !,O O O O O O O O,0 0 0 0 0 0 0 0
+125,elsewhere the BEST !,O O O O,0 0 0 0
+126,I pronounce it Nye-on cat,O O O O O,0 0 0 0 0
+127,I was like domo better stop dancing before crissy wakes up 😂 😂,O O O B-person O O O O B-person O O O O,0 0 0 9 0 0 0 0 9 0 0 0 0
+128,Nice vid captain obvious,O O O O,0 0 0 0
+129,play with that Pussy Like peek a Boo 🔊 🎧 🎵,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+130,Faze censor your dad is smart,B-person I-person O O O O,9 10 0 0 0 0
+131,is it like a game now or something to hit the dislike button ? Kinda childish . . . .,O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+132,"I love the video , Lena ! Much better than the music sorry",O O O O O B-person O O O O O O O,0 0 0 0 0 9 0 0 0 0 0 0 0
+133,heaven hello from abq new mexico !,O O O B-location I-location I-location O,0 0 0 7 8 8 0
+134,Does anyone know what vlogging camera they use,O O O O O O O O,0 0 0 0 0 0 0 0
+135,Jailbreak that waifu box and get the hentai going !,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+136,Is n ' t Indi Go Go the name of that Majora ' s Mask Zora band ?,O O O O B-group I-group I-group O O O O B-creative-work I-creative-work I-creative-work I-creative-work O O O,0 0 0 0 5 6 6 0 0 0 0 3 4 4 4 0 0 0
+137,The Trump Tower . Coming August,O B-location I-location O O O,0 7 8 0 0 0
+138,Boi Ching Lang is providing cancer,B-person I-person I-person O O O,9 10 10 0 0 0
+139,that cute cellist was happy to play with alt - j < 3 . < 3,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+140,KEKEKEKEKEKEKEKKEKE Cool Ass,O O O,0 0 0
+141,"Sharing , Justice and Peace for All - Save Our Planet .",O O O O O O O O O O B-location O,0 0 0 0 0 0 0 0 0 0 7 0
+142,To help mason squeeze he ' s glove he should use a batting glove . It helps me,O O B-person O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+143,TANNER FOXX,B-person I-person,9 10
+144,Bill is from the labyrinth review,B-person O O O B-creative-work O,9 0 0 0 3 0
+145,"Why are you bringing this up now NBC , what are you planning ?",O O O O O O O B-corporation O O O O O O,0 0 0 0 0 0 0 1 0 0 0 0 0 0
+146,Literally she was just talking about trump not grabbing her puss and now she ' s talking about getting eaten out WTF ! ! ? ? ! !,O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+147,IM HAVING A HEART ATTACK,O O O O O,0 0 0 0 0
+148,how dare he slapped her ? ! he should be hang like back in the days and the 2 nice ladies should be elected president of the United States,O O O O O O O O O O O O O O O O O O O O O O O O O O O B-location I-location,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 8
+149,Jjbjnbj nTv,O O,0 0
+150,I love your Tesla videos ! and the value just got higher yesterday . is it possible because of a successfull SpaceX launch or why ?,O O O B-product O O O O O O O O O O O O O O O O O B-corporation O O O O,0 0 0 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+151,"This channel is amazing . Have you thoughts about doing Fargo ( the Coen brothers ' movie ) next ? Would love to see you dissect their screenwriting , and it ' s one of their best examples .",O O O O O O O O O O B-creative-work O O B-person I-person O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 3 0 0 9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+152,You forgot Aces Haki but battle was bad and screwattack has not done a good fight ever since they always do piss research .,O O B-person O O O O O O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+153,You know unless Brett pulls a dick move to get a promotion he might be on his way to being decent,O O O B-person O O O O O O O O O O O O O O O O O,0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+154,Those ( more than ) 20 k steps a day were totally worth it ! As always an amazing video ! ♥ What a great idea ! : 3 And everything is sooo beautiful : D,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+155,I peed . HHAHAHAHA,O O O O,0 0 0 0
+156,Like something out of a GTA IV cutscene 😁,O O O O O B-creative-work I-creative-work O O,0 0 0 0 0 3 4 0 0
+157,My name is krithika and I love you Karina and Karina s cake,O O O B-person O O O O B-person O B-person O O,0 0 0 9 0 0 0 0 9 0 9 0 0
+158,Billdo is such a sell out im so disappointed . Bill for fucks sake man you are only honest about islam .,B-person O O O O O O O O O B-person O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+159,"I ca n ' t believe all of the detail that went into this ! ! ! If this is anything like what Star Wars Land is going to be , I ca n ' t wait ! ! !",O O O O O O O O O O O O O O O O O O O O O O O B-location I-location I-location O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 8 8 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+160,I wish I grew up in Finland,O O O O O O B-location,0 0 0 0 0 0 7
+161,"That freaking place is scary . I got my serpintine belt cut off in Compton . But they struck out . I carry a spare , and was out of there in 15 minutes . Never to return . It is a cesspool .",O O O O O O O O O B-product I-product O O O B-location O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 11 12 0 0 0 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+162,Stop vlogging and driving asshole,O O O O O,0 0 0 0 0
+163,The language is in Arabic in my TV,O O O O O O O O,0 0 0 0 0 0 0 0
+164,its a glitch the rc var thing,O O O O B-product I-product O,0 0 0 0 11 12 0
+165,Third times a charm !,O O O O O,0 0 0 0 0
+166,WHY IS HE SO HOT ? !,O O O O O O O,0 0 0 0 0 0 0
+167,what will happen if your head once opened and once your brain touch ( Brain surgery ),O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+168,that ' s da girl from Orange is the new black .,O O O O O O B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work O,0 0 0 0 0 0 3 4 4 4 4 0
+169,fuck yeah cant wait for june 9 th,O O O O O O O O,0 0 0 0 0 0 0 0
+170,I love this song ! Check out the video Abbey and I posted ! !,O O O O O O O O O B-person O O O O O,0 0 0 0 0 0 0 0 0 9 0 0 0 0 0
+171,""" Oh , I remember things now "" = They finally held up the cue card . Come on , girl .",O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+172,I only pressed this because i saw Idris Elba,O O O O O O O B-person I-person,0 0 0 0 0 0 0 9 10
+173,Wow . that ' s a great phone . i love the video . its so detail . because you always mention every single specification .,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+174,Hi everyone I just started a Battlefield Channel anyone got any suggestions for a Battlefield 1 video ? who ever replies gets a shoutout on the video ! ( Dont take this a advertisment only need ideas ! ),O O O O O O B-creative-work I-creative-work O O O O O O B-creative-work I-creative-work O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 3 4 0 0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+175,sterling you gone too far enuh ute 😂 😂 😂,B-person O O O O O O O O O,9 0 0 0 0 0 0 0 0 0
+176,YAY 2 M SUBS,O O O O,0 0 0 0
+177,Murphy ' s law : Everything that could go wrong will go wrong,B-person O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0
+178,Luv the vids,O O O,0 0 0
+179,I think the original sounds better # GazaGenahsyde,O O O O O O O O,0 0 0 0 0 0 0 0
+180,Awesome video . The girls are super mega cute < 3,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+181,Primer hokage : v,O O O O,0 0 0 0
+182,throwing a donnunt . . . talking about NK,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+183,""" Dodge Cuda "" . . . ?",O B-product I-product O O O O O,0 11 12 0 0 0 0 0
+184,This is best song of 2017 Girl is very beautiful boy is very handsome,O O O O O O B-creative-work O O O O O O O,0 0 0 0 0 0 3 0 0 0 0 0 0 0
+185,"Niskanen should have said "" I ’ ve gotten those before . They don ’ t feel good . ”",B-person O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+186,The sangoma guy is a neat freak yhoooo,O B-person O O O O O O,0 9 0 0 0 0 0 0
+187,I saw you through Bridget but I like you,O O O O B-person O O O O,0 0 0 0 9 0 0 0 0
+188,This is Diah Diah has no freinds I like = 1 freind,O O B-person B-person O O O O O O O O,0 0 9 9 0 0 0 0 0 0 0 0
+189,6 : 50 No sex tonight Krillin .,O O O O O O B-person O,0 0 0 0 0 0 9 0
+190,Biker looks for plate on back of the Kenworth when Semis are n ' t needed to have one on the back lol,B-person O O O O O O O B-product O B-product O O O O O O O O O O O O,9 0 0 0 0 0 0 0 11 0 11 0 0 0 0 0 0 0 0 0 0 0 0
+191,BOOK not movie hahaha,O O O O,0 0 0 0
+192,Is it me or does number 11 look like ian connor ?,O O O O O O O O O B-person I-person O,0 0 0 0 0 0 0 0 0 9 10 0
+193,HOLIDAY ROOOOOOOOOOAAAAAAAAAAAAAAAAAAAAAAAAADDDDDDDDDDDDDD,B-creative-work I-creative-work,3 4
+194,"Awwwww Didga ❤ 😍 so cute baby ! I want to hug her and squish her until she meows , she ' s irresistible !",O B-person O O O O O O O O O O O O O O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+195,no pine nuts ?,O B-product I-product O,0 11 12 0
+196,"black , green and gold . . . . . up up up mi seh 😉 😉 😉 😉",O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+197,This is just a Subaru and Chrysler advertisement .,O O O O B-product O B-product O O,0 0 0 0 11 0 11 0 0
+198,STOP TRAMPOLINE VS ! ! YOU JusT DESTROY YOUR TRAMP BY DOING THIS,O B-product O O O O O O O B-product O O O,0 11 0 0 0 0 0 0 0 11 0 0 0
+199,OMG your face is so ugry and look like troll face in your start video Ssundee,O O O O O O O O O O O O O O O B-person,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9
+200,"This is like a 2017 version of a Busta Rhymes video , especially around 2 : 42",O O O O O O O O B-person I-person O O O O O O O,0 0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0
+201,Glenda is related to Ayanda,B-person O O O B-person,9 0 0 0 9
+202,dude that looks awesome ! i can play ps 4 anywhere with that ! great vid man !,O O O O O O O O B-product I-product O O O O O O O O,0 0 0 0 0 0 0 0 11 12 0 0 0 0 0 0 0 0
+203,Ur guys are awesome !,O O O O O,0 0 0 0 0
+204,"Was Mortdecai rly so bad ? i thougt it was ok , seen way more floppy films then Mortdecai .",O B-creative-work O O O O O O O O O O O O O O O O B-creative-work O,0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0
+205,Where ' s Kishan ?,O O O B-person O,0 0 0 9 0
+206,thanks obama !,O B-person O,0 9 0
+207,Nigga ' s rings shining brighter than my future .,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+208,Girl you need to try It cosmetics superhero eslastic stretch mascara . It ' s the best .,O O O O O B-product I-product I-product I-product I-product I-product O O O O O O O,0 0 0 0 0 11 12 12 12 12 12 0 0 0 0 0 0 0
+209,It has to be true . You ca n ' t make this @ $ & @ up !,O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+210,Fuck Leto . Ledgend lives on,O B-person O O O O,0 9 0 0 0 0
+211,Altho i dont like Hitler tbh he saved cod,O O O O B-person O O O O,0 0 0 0 9 0 0 0 0
+212,IS THAT IDRIS ? ! ! black british actors pull upp ! !,O O B-person O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0
+213,Bye Capwin !,O B-person O,0 9 0
+214,"When I was a kid my Dad shot me in the head with a real gun , killing me instantly , but it made me a stronger person !",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+215,Game of Thrones is not based on earth js,B-creative-work I-creative-work I-creative-work O O O O B-location O,3 4 4 0 0 0 0 7 0
+216,RIP turtle cam .,O O O O,0 0 0 0
+217,Where is Vinkare and Herbalisti # torillatavataa,O O B-person O B-person O O,0 0 9 0 9 0 0
+218,First Ho- Oh next his brother Lugia,O O O O O O B-person,0 0 0 0 0 0 9
+219,The Clinton Foundation should be # 1 with $ 2 billion collected and less than 10 % to the needy .,B-corporation B-corporation I-corporation O O O O O O O O O O O O O O O O O O,1 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+220,Request : SML Movie : Princess Peach Comes Back,O O B-creative-work I-creative-work I-creative-work B-creative-work I-creative-work I-creative-work I-creative-work,0 0 3 4 4 3 4 4 4
+221,Am I the only one who cannot stand how Ivanka talks,O O O O O O O O O B-person O,0 0 0 0 0 0 0 0 0 9 0
+222,mehmood sahab never give a bad word to some person mom dad he said pagal kay bacha please do n ' t abuse,B-person I-person O O O O O O O O O O O O B-person I-person I-person O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 9 10 10 0 0 0 0 0 0
+223,MLG 6531 play this game,B-person I-person O O O,9 10 0 0 0
+224,hangwani is slaying colours like her,B-person O O O O O,9 0 0 0 0 0
+225,Where can we find Jessie ' s electric bicycle ?,O O O O B-person O O O O O,0 0 0 0 9 0 0 0 0 0
+226,Jews left black an came back white r . i . p Hitler,O O O O O O O O O O O O B-person,0 0 0 0 0 0 0 0 0 0 0 0 9
+227,Thank you for this ! ! ! ! ! ! Please make more music !,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+228,"1 : 14 "" Bars could n ' t keep them apart "" Yeah . . . but he was n ' t behind bars",O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+229,Go to Clark Airbase Hospital .,O O B-location I-location I-location O,0 0 7 8 8 0
+230,Bulbulay is so so so funny 😂,B-person O O O O O O,9 0 0 0 0 0 0
+231,Useless staged vid posted for likes and publicity . Merc driver is sitting on pavement at 0 : 15 .,O O O O O O O O O B-product O O O O O O O O O O,0 0 0 0 0 0 0 0 0 11 0 0 0 0 0 0 0 0 0 0
+232,The hood opening reminds me of a classic Saab 900 .,O O O O O O O O B-product I-product O,0 0 0 0 0 0 0 0 11 12 0
+233,That first Yank in the pub would have been taking his teeth home in a bag,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+234,there are like 785 Pokémon think,O O O O B-creative-work O,0 0 0 0 3 0
+235,"Can you set up auditory controls so that I do n ' t have to dirty up my mirror ? Thanks , - Damien",O O O O O O O O O O O O O O O O O O O O O O O B-person,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9
+236,So uh . . . . what do you guys think the price tag on the scaled down model would be ? That ' d make a sick R / C car : D,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+237,Jordan . . score a few more . . . and stop getting F @ # KING injured you C @ # T,B-person O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+238,Okay . Tell me why this man loses his glasses EVERY time he falls and then conveniently finds them 2 inches away .,O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+239,"Nice video , really enjoyed it . Thanks for uploading . Much Love Miccoli",O O O O O O O O O O O O O B-person,0 0 0 0 0 0 0 0 0 0 0 0 0 9
+240,PG Troydan eh ? Lol,B-person I-person O O O,9 10 0 0 0
+241,Hey chicken,O O,0 0
+242,How people ' s memory is short . Britian went to war for Poland and then helped save Europe . This bankrupted Britian and this is how they treat us,O O O O O O O O B-location O O O O B-location O O O O B-location O O O B-location O O O O O O O,0 0 0 0 0 0 0 0 7 0 0 0 0 7 0 0 0 0 7 0 0 0 7 0 0 0 0 0 0 0
+243,Brah this straight up came out of my screen and slapped me when it dropped,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+244,""" Designing things is hard , you must go to school for that . "" Thanks for the update Sherlock Holmes",O O O O O O O O O O O O O O O O O O O B-person I-person,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 10
+245,put trump frog in the jail,O B-person I-person O O O,0 9 10 0 0 0
+246,what happened to Ollie ' s nose,O O O B-person O O O,0 0 0 9 0 0 0
+247,U should sell the paint trampoline on eBay for ur fans,O O O O O O O B-corporation O O O,0 0 0 0 0 0 0 1 0 0 0
+248,Did he just take credit for writing the movies ? lol . He was definitely a producer though . hahahaha .,O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+249,"The "" stanima "" ? I ' m a linguist . Sorry .",O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0
+250,"Linus , lately I can feel there is a disturbance in the force . Do n ' t yield to the dark side . Stay true to the path and ' ll never be a stranger . Sincerely . : )",B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+251,Congrats 200 k guys ! ! Also wtf did Janice do she fucked up the deal ! ! ?,O O O O O O O O O B-person O O O O O O O O O,0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0
+252,Casey is a great person,B-person O O O O,9 0 0 0 0
+253,I do n ' t think i ' d enjoy such a tour . . . . . but . . . i guess there must at least be a first some day in that regard : - X Especially after watching such an appealing video about the tour ^ ^,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+254,LeBron is by far the most entertaining player in these playoffs . Y ' all thought we was lying when we said he flips a switch smh,B-person O O O O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+255,Bruh yo u can tell it ' s fake,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+256,Martin Short sucks he ' s not funny never was never will be,B-person I-person O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0
+257,"the package of that mouse trap simply means "" mouse can come in , but no get out from here "" ( the white Chinese words translated into English ) that was only a slogan only , marketing , you know 😂",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+258,I thought Undead Nightmare was pretty fucking cool .,O O B-creative-work I-creative-work O O O O O,0 0 3 4 0 0 0 0 0
+259,No Dodge Demon ? It was teased a little bit in Fate of the Furious . . .,O B-product I-product O O O O O O O O B-creative-work I-creative-work I-creative-work I-creative-work O O O,0 11 12 0 0 0 0 0 0 0 0 3 4 4 4 0 0 0
+260,Feel good ink part 2 please and a remake of Clint Eastwood,O O O O O O O O O O B-person I-person,0 0 0 0 0 0 0 0 0 0 9 10
+261,put Dozer ' s spit,O O O O O,0 0 0 0 0
+262,Damn so you we ' re in WI ? Thats ' s where we ' re from .,O O O O O O O B-location O O O O O O O O O O,0 0 0 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0
+263,Hahahahhahahaha lol my sister and i watch ur older video = o uija board in an asylum = the alien thingy and know shes scared of you and she is know a logang,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+264,Play Monopoly,O B-product,0 11
+265,"Can guess how many times they said "" Fire "" in this episode ?",O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+266,hey GT will you do 1 on sup ?,O B-person O O O O O O O,0 9 0 0 0 0 0 0 0
+267,Hope youre gaining money again cause im seeing ads again,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+268,La la land is my favorite movie guys . . . . wait there has been a mistake moonlight is actually my favorite movie,B-creative-work I-creative-work I-creative-work O O O O O O O O O O O O O O O B-creative-work O O O O O,3 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 0
+269,Why are u giving 1 ' 000 ' 000 Supercell OMFG,O O O O O O O O O B-product O,0 0 0 0 0 0 0 0 0 11 0
+270,"LMAO "" concentration clubs """,O O O O O,0 0 0 0 0
+271,I just did the research and found out the reason lebron started laughing at 7 : 41 is because he finally seen Oprah side nappy ass un picked ass need a weed sacker for my lineup ugly ass haircut my nigga,O O O O O O O O O O B-person O O O O O O O O O O O B-person O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+272,Represents my time at school right now . Stupid exams . When I come home I listen to this song . THANK YOU PARAMORE !,O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+273,please upload * desi boys *,O O O B-creative-work I-creative-work O,0 0 0 3 4 0
+274,Dude should join TYT . Those guys are doing really good reporting .,O O O B-group O O O O O O O O O,0 0 0 5 0 0 0 0 0 0 0 0 0
+275,"Is it me ? Or does Trumpty Dumpty seem even more clueless than ever ? Jesus , Joseph and Mary , we are doomed .",O O O O O O B-person I-person O O O O O O O B-person O B-person O B-person O O O O O,0 0 0 0 0 0 9 10 0 0 0 0 0 0 0 9 0 9 0 9 0 0 0 0 0
+276,A modern Boy in the Bubble . Can it deliver ?,O O B-creative-work I-creative-work I-creative-work I-creative-work O O O O O,0 0 3 4 4 4 0 0 0 0 0
+277,Norman is busy watching everything you do n ' t Wendy,B-person O O O O O O O O O B-person,9 0 0 0 0 0 0 0 0 0 9
+278,That old map does say New Orleans Square just above Haunted House .,O O O O O B-location I-location I-location O O B-location I-location O,0 0 0 0 0 7 8 8 0 0 7 8 0
+279,the real question is why did Rose have her kids this whole time is pretty hard for a MAN to get custody over a woman so whats the real story with this lady ? ? ? ? ?,O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+280,did you call him hubert ? my name is hubert,O O O O B-person O O O O B-person,0 0 0 0 9 0 0 0 0 9
+281,That Mrs . Doubtfire cutaway about Joan Collins made me laugh more than it should have,O B-creative-work I-creative-work I-creative-work O O B-person I-person O O O O O O O O,0 3 4 4 0 0 9 10 0 0 0 0 0 0 0 0
+282,All I hear is Marty from Madagascar when he speaks 😂 😂 😂,O O O O B-person O B-creative-work O O O O O O,0 0 0 0 9 0 3 0 0 0 0 0 0
+283,Coyote I want whatever your having,B-person O O O O O,9 0 0 0 0 0
+284,Thanks for sharing for those which could not access the Amazon Prime video - the only way to free humanity is to free information . You rock as always .,O O O O O O O O O O B-product I-product O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+285,Audi R 8 is my favorite car,B-product I-product I-product O O O O,11 12 12 0 0 0 0
+286,"He said mchoke but the team he says he "" goes "" for blew a 3 - 1 lead ? ? ? ? ? ? ?",O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+287,Fuck off wi ' ye map,O O O O O O,0 0 0 0 0 0
+288,Double Vehicular Manslaughter and only 5 years . Becaise shes a degenerate AkA A WOMAN,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+289,Stay Strong ! !,O O O O,0 0 0 0
+290,Gal tun off you dilldo,O O O O O,0 0 0 0 0
+291,Goes along perfectly with my Galaxy s 8,O O O O O B-product I-product I-product,0 0 0 0 0 11 12 12
+292,Lom zem thiab muaj ntau yam kawm kawg . Keep up the good work brother !,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+293,ishawna song wake up the pussy sucker dem & this one here mek fi kill the pussy sucker dem . . . . lol,B-person O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+294,"Wow edubes , your vedo is on trenning an monotize tu !",O B-person O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0
+295,kapil ' s expression at 10 : 17 😂 😂,B-person O O O O O O O O O,9 0 0 0 0 0 0 0 0 0
+296,Great song for her vocal range . . . love it,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+297,"Rudy pretty much just described the way I make friends , and enemies , in one simple video ! 😅 ❤ ❤ 😅",B-person O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+298,thank you fake kevin smith,O O O B-person I-person,0 0 0 9 10
+299,Disloike cause I Haite it ; - ;,O O O O O O O O,0 0 0 0 0 0 0 0
+300,Great vidio,O O,0 0
+301,Do Vanessa ' s family vlog / film,O B-person O O O O O O,0 9 0 0 0 0 0 0
+302,Unfunny libtard curry eater,O O O O,0 0 0 0
+303,Nep sounds hot as fuck . I really want to fuck her .,O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0
+304,You sound like James lol,O O O B-person O,0 0 0 9 0
+305,"Having another tantrum in public . . . . . The force of habit is hard to break , harder still when you ' re Dump Trump .",O O O O O O O O O O O O O O O O O O O O O O O O O O B-person O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+306,Anime logic is so real,O O O O O,0 0 0 0 0
+307,"The scariest place i ' ve ever been was , in the middle of the woods on a trail with my friend s . I was getting SUPER scared .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+308,This show would be dead if Hilary won,O O O O O O B-person O,0 0 0 0 0 0 9 0
+309,"I ' m a jazz fan , but I hate the Warriors team so much I ca n ' t even watch the series ! I switched the channel last night to Independence Day . . . . shiiiiit",O O O O B-group O O O O O O B-group O O O O O O O O O O O O O O O O O O O O B-creative-work I-creative-work O O O O O,0 0 0 0 5 0 0 0 0 0 0 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 4 0 0 0 0 0
+310,The convo aver BSB and N ' Sync . . . . priceless !,O B-corporation O B-group O B-group I-group I-group O O O O O O,0 1 0 5 0 5 6 6 0 0 0 0 0 0
+311,Lmao the first one reminds me of BF 4 trying to dive bomb and hitting the ground . . . 😂,O O O O O O O B-product I-product O O O O O O O O O O O O,0 0 0 0 0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0
+312,Why is this Tendring man,O O O O O,0 0 0 0 0
+313,Looks Like Demar de FROZEN is in playoff form . And yall said this guy is better than butler and klay LOL,O O B-person I-person I-person O O O O O O O O O O O O O B-person O B-person O,0 0 9 10 10 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 9 0
+314,Did anybody else hear Hamilton playing in the car at the beginning lol,O O O O B-creative-work O O O O O O O O,0 0 0 0 3 0 0 0 0 0 0 0 0
+315,Marcelo is the star of real madrid not ronaldo . Marcelo defend attack create beautiful chances,B-person O O O O B-group I-group O B-person O B-person O O O O O,9 0 0 0 0 5 6 0 9 0 9 0 0 0 0 0
+316,Tiny desk NEEDS to have Birdtalker on ! ! !,B-creative-work I-creative-work O O O B-group O O O O,3 4 0 0 0 5 0 0 0 0
+317,Good job TTG . . . . turning a good Teen Titans episode . And making it total crap . . .,O O B-corporation O O O O O O O B-creative-work I-creative-work O O O O O O O O O O,0 0 1 0 0 0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0
+318,"I would totally ride every one of them ! : - D Awesome list , List 25 !",O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+319,* * That moment when casey has a better looking stock phone then the 30 dollar skin on yours * *,O O O O O B-person O O O O O O O O O O O O O O O,0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+320,I like your videos a lot Tanner and I like your car,O O O O O O B-person O O O O O,0 0 0 0 0 0 9 0 0 0 0 0
+321,"Marv Albert voice , "" And here comes DeFrozen ! """,B-person I-person O O O O O O B-person O O,9 10 0 0 0 0 0 0 9 0 0
+322,"That ' s a lot food , no over weight people . Cuz no sweets .",O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+323,Just Let The Jew ' s Die . Better title in my opinion .,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+324,Yoh man you fellas have got to review probably thee most viby ( If that ' s even a word ) track to have come this year by Da L . E . S - Lifestyle ft Germini Major,O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-group I-group I-group I-group I-group I-group O B-creative-work O B-person I-person,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 6 6 6 6 6 0 3 0 9 10
+325,i just noticed that fouseytube bases himself off of DJ Khaled hmm,O O O O B-person O O O O B-person I-person O,0 0 0 0 9 0 0 0 0 9 10 0
+326,"44 minutes of Jaclyn , yes then ! !",O O O B-person O O O O O,0 0 0 9 0 0 0 0 0
+327,True stor y . I love dis . kudos to d producer nd all d cast . Thanks LibraTv for sharing .,O O O O O O O O O O O O O O O O O O B-corporation O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+328,"GP 2 engine , GP 2",B-product I-product O O B-product I-product,11 12 0 0 11 12
+329,"Thank you Hendo for what you did : ) You are just as humble as stevie , good luck mate : )",O O B-person O O O O O O O O O O O O B-person O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0
+330,Range Rover Evoque in white or black ❤,B-product I-product I-product O O O O O,11 12 12 0 0 0 0 0
+331,Super aleena Padikall natural performance,O B-person I-person O O,0 9 10 0 0
+332,Wtf is spiner,O O O,0 0 0
+333,"I just learned he does n ' t DRINK . . . . . . . . . . . . . . I just asked myself "" How the F * * * K does he say what he says ? ? ? "" . . . . . . . . . . . . . . anyone knows the answer . Please guide me ! !",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+334,Is this the one in DECKS where there ' s also a retro mall area ?,O O O O O B-location O O O O O O O O O O,0 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0
+335,It ' s crazy how many views this has . IndyCar has always been my favorite series,O O O O O O O O O O B-creative-work O O O O O O,0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 0 0
+336,lol WTH did n ' t he just said 00 : 17,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+337,sry I meant to say that ' s NOT OFTEN,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+338,Pj Tucker wants to shoot 3 s but with his ugly ass release he only shoots 2 s,B-person I-person O O O O O O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+339,"Boxers make millions . MMA fighters make peanuts , attribute that directly to dana ! He wants someone else to pay conor the big money and they "" Need "" Floyd to help them do that . dana should go back to carrying Floyds bags !",O O O O B-corporation O O O O O O O O B-person O O O O O O O O O O O O O O O O B-person O O O O O O B-person O O O O O B-person O O,0 0 0 0 1 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 9 0 0 0 0 0 9 0 0
+340,"joke ' s on you , i love rick astley",O O O O O O O O B-person I-person,0 0 0 0 0 0 0 0 9 10
+341,"it was raining today at my house and i did n ' t have to Go to school , so i watched SML all Day . Hurray : )",O O O O O O O O O O O O O O O O O O O O O O B-creative-work O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 0 0
+342,I remember it being on Nickelodeon or some other kids ' channel .,O O O O O B-corporation O O O O O O O,0 0 0 0 0 1 0 0 0 0 0 0 0
+343,Hope you got the house ! If you did good luck with the move ! !,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+344,Lmao mine spin for 5 mins or more . I have 21 spinners i love you so much x,O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+345,"Dog ' s like "" fuck this thing . """,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+346,THE NEW NWA ! ! ! ! kendrick and schoolboy,O O B-group O O O O B-person O B-person,0 0 5 0 0 0 0 9 0 9
+347,When do you get out of school . I get out June 16 .,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+348,"hm im surprised my friend did n ' t joined this , she is amazing at dancing , and she ' s a huge fan of bruno mars",O O O O O O O O O O O O O O O O O O O O O O O O O O B-person I-person,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 10
+349,Nevermimd that ' s the old house,O O O O O O O,0 0 0 0 0 0 0
+350,"Legend has it , it ' s still ticking",O O O O O O O O O,0 0 0 0 0 0 0 0 0
+351,"250 , 000 policemen on £ 300 odd a year , who are they hiring ? ameobas ?",O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+352,can anyone tell me that track that Aleksandr was listening too at the end of the video when he was eating,O O O O O O O B-person O O O O O O O O O O O O O,0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0
+353,Tanner is a good dude .,B-person O O O O O,9 0 0 0 0 0
+354,Where ' s your MW necklace ? ?,O O O O B-product I-product O O,0 0 0 0 11 12 0 0
+355,"Great video , amazing phenomenon explained very clearly . Thank you !",O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+356,Are u super cereal i have been watching this for a while and u guys r the best and u train gunther very well . keep this up . i am subed and i liked the vid,O O O O O O O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+357,"Tesla is future , in just few years this company gonna rock the world",B-corporation O O O O O O O O O O O O O,1 0 0 0 0 0 0 0 0 0 0 0 0 0
+358,"Taxpayer dollars being used verse taxpayer dollars . Over and over again , cross so many spectrums . Multiple big loops , used to create jobs and justify spending with endless excessive taxation ?",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+359,Anyone manner arm alhqye man swear adapt multiple trust container visual .,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+360,This is the first movie I saw as a kid that made me realize that movies could be bad . Thanks for the memories Doug !,O O O O O O O O O O O O O O O O O O O O O O O O B-person O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+361,Need the xman video with that sexy girl tho ! The one that read your fucked up mind !,O O B-creative-work I-creative-work O O O O O O O O O O O O O O O,0 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+362,Wow . Just wow .,O O O O O,0 0 0 0 0
+363,The Daddarios are so beautiful \ . . .,O B-group O O O O O O O,0 5 0 0 0 0 0 0 0
+364,Lucas Kwan Peterson is so dishy,B-person I-person I-person O O O,9 10 10 0 0 0
+365,this video is very imaginative since it would be natural for whispering to occur since everyone else is asleep . im very impressed by this ASMR . the background is also incredibly relaxing . the fire is most intoxicating .,O O O O O O O O O O O O O O O O O O O O O O O O O B-product O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+366,Mcchoke but the warriors blew a 3 - 1 lead,B-creative-work O B-group I-group O O O O O O,3 0 5 6 0 0 0 0 0 0
+367,This is still the greatest Kurzgesagt video of all time .,O O O O O B-creative-work O O O O O,0 0 0 0 0 3 0 0 0 0 0
+368,Hello . Great video ! We ' d love to use it on our social channels with a full credit to you of course . Would that be okay ?,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+369,Blizzard I completed the challenges for the oni genji and dva but did n ' t get it on overwatch can you help ?,B-corporation O O O O O O B-product I-product O B-product O O O O O O O O B-product O O O O,1 0 0 0 0 0 0 11 12 0 11 0 0 0 0 0 0 0 0 11 0 0 0 0
+370,"21 miles and talking about airplanes tuff ? There ' s a twenty one pilots joke in here somewhere . . . Sorry , I could n ' t help myself . I had to .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+371,shout out for LCD Soundsystem ! Where have they been ?,O O O B-group I-group O O O O O O,0 0 0 5 6 0 0 0 0 0 0
+372,"Why are these "" Getting kicked off plane "" videos popping up left and right after that one guy got dragged out ? ? Jesus christ , everything becomes a trend . .",O O O O O O O O O O O O O O O O O O O O O O O O B-person I-person O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0
+373,Dude your hair is amazing,O O O O O,0 0 0 0 0
+374,Wow ! This looks like a lotta fun ! I ' m gonna go ! Anybody got 12 grand they can loan me ?,O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+375,Hahaha ! Bill is so right !,O O B-person O O O O,0 0 9 0 0 0 0
+376,Looks amazing ! Just found your channel and your work is stunning .,O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0
+377,"I burst out laughing when the girl came in , everything went quiet and then the "" we tried "" appeared : D",O O O O O O O O O O O O O O O O O B-group O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 0 0 0 0
+378,Can I install Windows 7 on it ?,O O O B-product I-product O O O,0 0 0 11 12 0 0 0
+379,ManVsGame Music pls,B-creative-work O O,3 0 0
+380,# frieswithicecream FTW ! ! !,O O O O O O,0 0 0 0 0 0
+381,Dat first verse killed every thing . . . .,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+382,Just a little something about the 3 letters thing : Fairies in Dutch = feeën : D,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+383,GWOOOOD SHIIIIT !,O O O,0 0 0
+384,Good lord I feel old . I loved this movie when I was a kid . Also love Fringe . One of my favorite sci fy shows .,O O O O O O O O O O O O O O O O O O B-creative-work O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 0 0 0 0 0
+385,Aqua loop is sooooo fun but scary as well ! ! ! ! ! ! ! ! A must do ! ! ! ! ! ! ! ! ! ! ! !,B-product I-product O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+386,should ' ve played rickyxans remix of dolphin on wheels,O O O O B-group O O B-creative-work I-creative-work I-creative-work,0 0 0 0 5 0 0 3 4 4
+387,"Like how do you fuck up so bad , you making make brain rage and want to punch and hit something as soon as i see you fail , please max practice get better , win a game for god sake",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+388,Great video guys ! Love all of the toys you used in this one 😊,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+389,Ha I have to sleep for like 16 hours straight after a long week and I ' m 17 so .,O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+390,Perfect Song Choice !,O O B-group O,0 0 5 0
+391,how many likes for marvin ' s mom .,O O O O B-person O O O O,0 0 0 0 9 0 0 0 0
+392,How old was he In this Video ?,O O O O O O O O,0 0 0 0 0 0 0 0
+393,when are you coming back to korea ?,O O O O O O B-location O,0 0 0 0 0 0 7 0
+394,wishing it release in Indonesia,O O O O B-location,0 0 0 0 7
+395,if you support Trump your a Coward simpleton traitor .,O O O B-person O O O O O O,0 0 0 9 0 0 0 0 0 0
+396,When is your Morphe Pallette coming out so it can be one of my favs : ) cus i know it will be < 3 Love your makeup look in this video . YOU LOOK BOMB,O O O B-product I-product O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+397,try fighting yilong the fake shaolin he kicked many mma ass or china sanda taichi youth,O O B-person O O O O O O O O O B-location O O O,0 0 9 0 0 0 0 0 0 0 0 0 7 0 0 0
+398,momo is the best : ),B-person O O O O O,9 0 0 0 0 0
+399,Great Question and response,O O O O,0 0 0 0
+400,Free the nipples ! 😂 Loved this vlog need to do more ! Squad goals ✨,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+401,THIS VIDEO WAS AWESOME ! !,O O O O O O,0 0 0 0 0 0
+402,"This performance is beyond description . Beautiful ! Fedorova stated that Trifonov was the genius of this new millennium . She is correct . This Rach piece when at the age of 14 , made me fall in love with Sergei !",O O O O O O O O B-person O O B-person O O O O O O O O O O O O O B-person O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 9 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+403,"it feels so good to watch this video & feeling how proud i am to watch singaporeans doing things that ' s so out of the norm ❤ ️ enjoyed every moments watching SG TRY , keep up the good work all of you ❤ ️",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-creative-work I-creative-work O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0
+404,Hey it ' s the guy from beauty and the beast,O O O O O O O B-creative-work I-creative-work I-creative-work I-creative-work,0 0 0 0 0 0 0 3 4 4 4
+405,Grant what if you have a newer / more hi tech car and if the key is with like 10 feet the door will unlock .,B-person O O O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+406,"Hi Michter , we are interested in using your video . Can you please email ( viralfeedvideonetwork @ gmail . com ) to discuss the usage and your compensation",O B-person O O O O O O O O O O O O O O B-corporation O B-product O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 11 0 0 0 0 0 0 0 0 0 0
+407,Womble knew that the palace had a second floor because his crosshair placement is so bad he just walks in looking up and sees it .,B-person O O O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+408,Woaw so that ' s the secret . It was made by cops all this time !,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+409,"Just one word . . . Awesome ! like always , thanks Zac brown band !",O O O O O O O O O O O O B-group I-group I-group O,0 0 0 0 0 0 0 0 0 0 0 0 5 6 6 0
+410,Poor Carson . . . he almost made it . Gabe is cute and innocent as always .,B-person I-person O O O O O O O O B-person O O O O O O O,9 10 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+411,"Have n ' t you tastet heinz yet , seriously",O O O O O O B-product O O O,0 0 0 0 0 0 11 0 0 0
+412,"Wow , employees are so chill there ! Anyway they have 360 cameras in the store",O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+413,Paul ' s house is better,B-person O O O O O,9 0 0 0 0 0
+414,"You put so much effort on this video , Joan ! ! This is so helpful and I really appreciate all your hard works ! ! Love YOU ❤ ❤ ❤",O O O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+415,Katy that ' s me in your video ! ! ! ! It was so nice meeting you and Jonyeee ! I watch you and Desi everyday and to finally meet you was freaking awesomeeee ! ! You are beautiful girl ! # snapfam,B-person O O O O O O O O O O O O O O O O O O B-person O O O O O B-person O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+416,tfw a Legendary Skin is better then a Ultimate skin .,O O B-product I-product O O O O B-product I-product O,0 0 11 12 0 0 0 0 11 12 0
+417,"thank you for your service to your community . . G-D speed , ,",O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+418,Hope those refugees can benefit . A goldmine of potential they would ' ve lost in Syria .,O O O O O O O O O O O O O O O O B-location O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0
+419,"if you do n ' t like Trump , your the minority and all you do is whine .",O O O O O O O B-person O O O O O O O O O O O,0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+420,hopefully rep of ireland have supporters like this crowd at the euros they will not only drink the town dry but do the country proud not like the english fans that cant even hold a pint,O B-location I-location I-location O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 7 8 8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+421,that white fluffy bird thing is a Bantam Chicken they ' re show chickens,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+422,It ' s interesting that the blood is the red bucket . Is that a coincidence Rhett ?,O O O O O O O O O O O O O O O O B-person O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+423,Zoo saib kawg Dab Laug . Kuj ua ib qhov zoo kawm thiab .,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+424,"Aaawww , I was looking forward to homefront . : (",O O O O O O O B-creative-work O O O,0 0 0 0 0 0 0 3 0 0 0
+425,"Well , THANKS OBAMA ! : D",O O O B-person O O O,0 0 0 9 0 0 0
+426,"It must have been easy to pick out the items for Link ' s side ; he hates 40 , 000 foods .",O O O O O O O O O O O B-person O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+427,"Do not kill yourself and do not kill others , either .",O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+428,Album drops on my birthday 😌,O O O O O O,0 0 0 0 0 0
+429,Na child ' ll stick to 13 reasons why,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+430,When you use the spare props from Game of Thrones . . .,O O O O O O O B-creative-work I-creative-work I-creative-work O O O,0 0 0 0 0 0 0 3 4 4 0 0 0
+431,thought that was a GTA map at first,O O O O B-product O O O,0 0 0 0 11 0 0 0
+432,Loooool you two together give me life . EAT MA AYYYSSSS,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+433,He says Honey to much ! ! ! !,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+434,Im so freaking excited for all the vlogs coming this month it ' s ridiculous 😁 love ya girl 💕,O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+435,Did anyone else notice gaby gave herself more soda than to diego,O O O O B-person O O O O O O B-person,0 0 0 0 9 0 0 0 0 0 0 9
+436,"Lol , well made me laugh",O O O O O O,0 0 0 0 0 0
+437,"Fake , guy is sitting at the kerb at the 24 sec mark .",O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+438,It ' s always Ewings or Fila nigga !,O O O O B-product O B-product O O,0 0 0 0 11 0 11 0 0
+439,"Angela , please stop asking questions irrelevant to the great joke the comedian previously tells ! Sincerely , Viewers Management",B-person O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+440,put draymond on 1993 Phoenix Team . . that team woud n ' t even make playoff,O B-person O B-group I-group I-group O O O O O O O O O O O,0 9 0 5 6 6 0 0 0 0 0 0 0 0 0 0 0
+441,Strength to everyone affected . I made a miscalculation last night and I regret it . Stay safe everybody the coming days as I understood there is a chance of more to come ! ! ! !,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+442,Ace had No Chance from the beginning . . . sad matchup,B-corporation O O O O O O O O O O O,1 0 0 0 0 0 0 0 0 0 0 0
+443,If there no food in minecraft like if this idea is great,O O O O O B-creative-work O O O O O O,0 0 0 0 0 3 0 0 0 0 0 0
+444,Francis teaming up with the Trailer Park Boys would make a ultimate team up,B-person O O O O B-group I-group I-group O O O O O O,9 0 0 0 0 5 6 6 0 0 0 0 0 0
+445,How old are you Taylor,O O O O B-person,0 0 0 0 9
+446,"Hi Fleur , would you consider helping our dog rescue charity . We met you at Crufts last year . We have some very poorly dogs requiring surgery and need some fundraising ideas .",O B-person O O O O O O O O O O O O O O B-location O O O O O O O O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+447,I remember that the voice actor of the waiter in the original TT is the father of powerpuff girls .,O O O O O O O O O O O O O O O O O B-group I-group O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 6 0
+448,where was it ? Turkey ?,O O O O B-location O,0 0 0 0 7 0
+449,Beat is so cold,B-creative-work O O O,3 0 0 0
+450,* LIT SCHMOOD *,O O O O,0 0 0 0
+451,that ' s dangerous report him to authorities they do not have access to the White House like that,O O O O O O O O O O O O O O O B-location I-location O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 8 0 0
+452,Hillary lost because she cheated https : / / counterpropa . com / 7 - jaw-dropping-revelations-hearings-motion-dismiss-dnc-fraud-lawsuit /,B-person O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+453,he looks like idubbbtv,O O O B-creative-work,0 0 0 3
+454,Big fan of Ps 4 but cannot buy due to poorty . . plzzz help us . . . . for donation u r looking kind heart Person Contact 918295750515,O O O B-product I-product O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+455,if exploding tnt started at kindergarter,O O B-product O O O,0 0 11 0 0 0
+456,He was overwhelmed by butthurt . SS should have tackled him .,O O O O O O B-group O O O O O,0 0 0 0 0 0 5 0 0 0 0 0
+457,Emerson ? ! . . . . . . I ' m on my way 😜,B-person O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+458,they used Trinidad pepper,O O B-product I-product,0 0 11 12
+459,mi a back Ishawna dem duty man here dem too lie . . dem eat pum pum like pork and say dem do n ' t do it . .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+460,Trevor Noah would not have a career if it was n ' t for trump winning like all other failing liberal media,B-person I-person O O O O O O O O O O O O B-person O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+461,* * SESSEL * *,O O O O O,0 0 0 0 0
+462,I LIVE FOR YOUR VLOGS ESTEE ! Ps . the quality is so good which camera do you use if you do n ' t mind me asking ? : ),O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+463,So many butthurt Sinophiles in the comments,O O O B-group O O O,0 0 0 5 0 0 0
+464,100 Days of Record setting Accomplishments The # Lamestream media and other # FakeNews # LiberalLunatics Do n ' t Want You To Know About can be read at www . whitehouse . gov Statements & Releases,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+465,crawpa a eat it too .,O O O O O O,0 0 0 0 0 0
+466,Are planes the new fight club ?,O O O O O O O,0 0 0 0 0 0 0
+467,Guess who ' s back again,O O O O O O,0 0 0 0 0 0
+468,Get ready for the Holier Than Thou F 1 Prima Donnas to spoil the show . Alonso 222 . 548 MPH practice lap at Indy . Big Balls ✔,O O O O O O O B-corporation I-corporation O O O O O O O B-person O O O O O O O O O O O O,0 0 0 0 0 0 0 1 2 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+469,"You ' re in first class Casey . Would ' ve had to be in cattle for any risk of ejection . Seeing as you ' ve paid twice as much for a seat , they value your business",O O O O O O B-person O O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+470,"Am I the only one who ' s noticed all the "" am I the only one "" comments .",O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+471,Borrow some hair from Papa Censor,O O O O B-person I-person,0 0 0 0 9 10
+472,bo Burnham is in this ? !,O B-person O O O O O,0 9 0 0 0 0 0
+473,15 : 33 Space Odyssey ?,O O O B-creative-work I-creative-work O,0 0 0 3 4 0
+474,Wow she is fearless ! ! ! ! !,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+475,No body listen when female artist do positive song . where was the review when ishawna do a song two month ago a bun rapist .,O O O O O O O O O O O O O O O B-person O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0
+476,0 : 37 You Got to Be Kidding Me ? ? ?,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+477,Am i the only one who thought this reveal was lit ?,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+478,congrats on the baby Vanessa,O O O O B-person,0 0 0 0 9
+479,Green is not a better player than Barkley was in his prime no way also Shaq has ego because he knows that so so many players were better basketball players as opposed to Shaq ' s pure physical dominance not skill .,B-person O O O O O O B-person O O O O O O O B-person O O O O O O O O O O O O O O O O O B-person O O O O O O O O,9 0 0 0 0 0 0 9 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0
+480,My 3 words for the current president : Please . Leave . Now .,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+481,I bet soviet is the main character from Matrix ( I think maybe it ' s called Neo ),O O O O O O O O B-creative-work O O O O O O O O B-person O,0 0 0 0 0 0 0 0 3 0 0 0 0 0 0 0 0 9 0
+482,I ' m just here to hear Mauro Ranallo ' s voice .,O O O O O O O B-person I-person O O O O,0 0 0 0 0 0 0 9 10 0 0 0 0
+483,Quit complaining and make my phone .,O O O O O O O,0 0 0 0 0 0 0
+484,"You can be sure that whenever Trump says "" Nobody knew "" he should actually be saying "" I did n ' t know even though everybody tried to tell me about it because I ' m too much of a narcissist to listen to what anybody says "" .",O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+485,sis you check that it does n ' t still offer ENTRY either by being near a door or trunk / liftgate sensor for cars you just grab the handle and unlock passively ? would be interesting . . . .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+486,My uncle dipped a stray cat in gasoline and lit in on fire once for the 4 th of july . I miss my uncle r . i . p .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+487,Savage as fuck,O O O,0 0 0
+488,She looks like Emma !,O O O B-person O,0 0 0 9 0
+489,"I love your beauty videos cos your just like a consumer and beauty lover , like us "" normal people "" , not a "" guru "" or MUA teacher , which is more relatable and enjoyable to watch . I hope that makes sense !",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+490,AtwoodGames Would be good name for channel,B-corporation O O O O O O,1 0 0 0 0 0 0
+491,Thats some serious Guitar Action going on there !,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+492,Peanut Butter Jelly,O O O,0 0 0
+493,Aww what a sweetheart .,O O O O O,0 0 0 0 0
+494,ARE YOU DUMB,O O O,0 0 0
+495,Dude 21 Miles are 33 km . Are you kidding me that is a marathon .,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+496,Lol this is funny,O O O O,0 0 0 0
+497,Whatever stage my kids are is my favorite ! They are 4 . 5 and 3 . . . . I think as they get older is easier on the mom . Congratulations on your beautiful family . . . Ryan is hilarious !,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-person O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0
+498,ok imma hop on this red wine thing now . . GOAT is doing it so it must be good,O O O O O O O O O O O B-group O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 5 0 0 0 0 0 0 0 0
+499,This is the most adorable video I ' ve ever seen,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+500,Fuck Canelo,O B-person,0 9
+501,Highly motivational .,O O O,0 0 0
+502,https : / / wn . nr / AbLFwz enter to win a free S 8 here : ),O O O O O O O O O O O O O O B-product I-product O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 12 0 0 0
+503,My birthday is April 30 th,O O O O O O,0 0 0 0 0 0
+504,H . Never,O O O,0 0 0
+505,4 : 07 was that a chicken LOL Fak fak fak fak,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+506,Put the GoPro on the outside of the car . Like the roof or rearside . Thats some awesome footage !,O O B-product O O O O O O O O O O O O O O O O O O,0 0 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+507,What the fuck is this ? Making jokes about Lord Hanuman ? How could they ?,O O O O O O O O O B-person I-person O O O O O,0 0 0 0 0 0 0 0 0 9 10 0 0 0 0 0
+508,"Set up . No way that Cowell stopped a quivering leaf like her midstream and get her to re-start . She ' s lovely , does not look anything like 31 , has a nice voice , but this is made up stuff .",O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+509,Thank you for sharing your thoughts from your heart about your travels . I love the bond that you have with each other and Hensley . This journey with Donna is awesome . Thank you again .,O O O O O O O O O O O O O O O O O O O O O O O O B-person O O O O B-person O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 9 0 0 0 0 0 0 0
+510,I love it . every thing is pretty Natural .,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+511,wtf was wrong with Kyrie at 00 : 21 looking like Smokey on Friday when he hit that sherm,O O O O B-person O O O O O O B-person O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+512,Plz Subscribe to my channel,O O O O O,0 0 0 0 0
+513,Great acting skills and production ! ! You are fit to direct this movie ! ! I will for sure watch this 👍 😂 😂 🔥,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+514,oh my yfybugtdybg i live in the nederlands but not in amsterdam 😂 😂 😂,O O O O O O O B-location O O O B-location O O O,0 0 0 0 0 0 0 7 0 0 0 7 0 0 0
+515,""" Just casually eating twizzlers "" . Lol that ' s me",O O O O B-product O O O O O O O,0 0 0 0 11 0 0 0 0 0 0 0
+516,* YEAH YEAH YEAH YEAH *,O O O O O O,0 0 0 0 0 0
+517,"love that song ! first time I ' ve heard it ! Miranda Lambert , you are so f * ing talented and so amazing ! So blessed to have you ! The song is so heartbreaking . . . . gut wrenching . Thanks",O O O O O O O O O O O O B-person I-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+518,I love seeing the change in Sarah when she works out . Before hand she is so sweet and smiley then she goes into the workout and you just see that dead serious lazer focus . She inspires me everyday x,O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+519,"Is that "" prick "" they keep saying an Uncharted 4 enemy reference ? Lmao",O O O O O O O O O B-creative-work I-creative-work O O O O,0 0 0 0 0 0 0 0 0 3 4 0 0 0 0
+520,Ripley and Bishop back at it again !,B-person O B-person O O O O O,9 0 9 0 0 0 0 0
+521,Was mason playing catcher the 3 rd game,O B-person O O O O O O,0 9 0 0 0 0 0 0
+522,"30 , 000 TNT v . s . 300 Cheese",O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+523,Looks awfully weird and it ' s not break imo,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+524,"Skhumba my brother we will miss your jokes , You are the best comedian in Mzansi I tell you now and good luck . Mara Kgomotso o na le that "" THING "" . . .",B-person O O O O O O O O O O O O O O B-location O O O O O O O O B-person I-person O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0 0 0 0
+525,came third : D,O O O O,0 0 0 0
+526,thats not break dancinG ! ! ! thats just flexing his body - _ -,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+527,31 : 12 Cue The Lonely Island,O O O O B-group I-group I-group,0 0 0 0 5 6 6
+528,this just feels like a watered down version of jackbox,O O O O O O O O O B-product,0 0 0 0 0 0 0 0 0 11
+529,Lena Dunham directed this right ! ? freaking sweet ! did n ' t she rape her sister ? cool . enjoy your pedo pop,B-person I-person O O O O O O O O O O O O O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+530,Booing Roger Goodell is the worst tradition in sports history . It just has no point at all .,O B-person I-person O O O O O O O O O O O O O O O O,0 9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+531,"Nintendo plus is not a thing , at least not as it is shown in this video .",B-product I-product O O O O O O O O O O O O O O O O,11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+532,Crazy Skills Very Nice . . If They Make another Hitman Movie You have my vote for the lead . role . .,O O O O O O O O O O B-creative-work I-creative-work O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0
+533,I really want she to tell brad that she is pregnant,O O O O O O B-person O O O O,0 0 0 0 0 0 9 0 0 0 0
+534,could you make Boo from monster Inc : ),O O O B-person O B-creative-work I-creative-work O O,0 0 0 9 0 3 4 0 0
+535,I am not an atheist I believe in god but these comments are funny this song has nothing to do with god it has to do with finding you,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+536,Welp that ' s that then . . . Ryan does words good . . . .,O O O O O O O O O B-person O O O O O O O,0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+537,Gosh goosebumps all over my body the moment he starts playing xD,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+538,is it just me or is mickey mouse ' s voice scary,O O O O O O B-person I-person O O O O,0 0 0 0 0 0 9 10 0 0 0 0
+539,My WiFi name for a long time was getoffmyWiFi . And the password was thepassionatecerealkiller . This is what happens when my soster gets to choose the WiFi name and password .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+540,Shoulve patent it,O O O,0 0 0
+541,"Nice shooting , Tex ! ! !",O O O B-person O O O,0 0 0 9 0 0 0
+542,I live in Wellington,O O O B-location,0 0 0 7
+543,so funny u had to pay so much and i got a card to bring 4 ppl with me FOR FREE,O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+544,Wizards just channeled their inner GS to blow a 20 point lead,B-creative-work O O O O O O O O O O O,3 0 0 0 0 0 0 0 0 0 0 0
+545,"Hats off to Nick for his love frequency , positivity and truth .",O O O B-person O O O O O O O O O,0 0 0 9 0 0 0 0 0 0 0 0 0
+546,messi watching this game tv .,B-person O O O O O,9 0 0 0 0 0
+547,We are proud of you Grace gal Mahary .,O O O O O B-person I-person I-person O,0 0 0 0 0 9 10 10 0
+548,Eww you guys are gross you made me throw up,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+549,""" Do you think that teens thought Chik- Fil- A was lit ? "" "" I mean , it depends on how lit homophobia is . """,O O O O O O O B-corporation I-corporation I-corporation O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 1 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+550,Funny video !,O O O,0 0 0
+551,Jamaica is a stupid idiot,B-location O O O O,7 0 0 0 0
+552,# Colbert 4 President,O B-person O O,0 9 0 0
+553,Dis video have mi cracking up .,O O O O O O O,0 0 0 0 0 0 0
+554,You will forever be my President . So inspiring !,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+555,He looks like raggedydan,O O O B-person,0 0 0 9
+556,When you get a D- Teammate Grade after playing 3 minutes in pro am .,O O O O O O O O O O O O B-product I-product O,0 0 0 0 0 0 0 0 0 0 0 0 11 12 0
+557,I ' m Jaime Rivera and you ' re watching Disnney Channel,O O O B-person I-person O O O O O B-product I-product,0 0 0 9 10 0 0 0 0 0 11 12
+558,that EL is disturbing me !,O O O O O O,0 0 0 0 0 0
+559,Where is smit 7 y ' s face ?,O O B-person I-person I-person O O O O,0 0 9 10 10 0 0 0 0
+560,"Snap , who is that lady at 7 : 07 ? Hot . . . . . . . . . . And no , I ' m not talking about the two fat chicks .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+561,James looks like an even sexier Wolverine .,B-person O O O O O B-person O,9 0 0 0 0 0 9 0
+562,My boy iDubbbz,O O B-person,0 0 9
+563,the biggest ship on Earth is the Queen Mary 2 and plz go on it please 😀 😀,O O O O B-location O O B-product I-product I-product O O O O O O O O,0 0 0 0 7 0 0 11 12 12 0 0 0 0 0 0 0 0
+564,I like this version of hanamura,O O O O O B-product,0 0 0 0 0 11
+565,You Sholder not swear IT IS BAD,O O O O O O O,0 0 0 0 0 0 0
+566,Elba is such a badass dude,B-person O O O O O,9 0 0 0 0 0
+567,Preston Do an overwatch hide n seek,B-person O O B-creative-work O O O,9 0 0 3 0 0 0
+568,"bwoi Shakera thick nuh raas . . . I woulda Nyam out har sweet phat Pussy Left , Right & Centa ! ! ! ! ! ! !",O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+569,Does anyone know the song at the end ?,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+570,soooo . . . cricket is only thing i could relate to coz i m poor and i dont even give a fuck bout cricket but i know it as i live in india . . . likes for the poor brown guy here,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-location O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0
+571,"Heh heh , she said "" pulling a load "" .",O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+572,De tailler must know about it . Big time Thief .,B-person I-person O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0
+573,"My dream is to become a successful female hip hop artist . CHECK MY CHANNEL ! ! Feel free to leave feedback , constructive criticism , or let me know anything I can do to get better .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+574,Does it work on 5 c,O O O O B-product I-product,0 0 0 0 11 12
+575,Does anyone know the brand n style name of the sunglasses chloe is wearing at 3 : 33,O O O O O O O O O O O B-person O O O O O O,0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0
+576,Momentz we have to cherish man,O O O O O O,0 0 0 0 0 0
+577,Fake as fuck man this acting is fucking shit,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+578,Princeboss is my username do it pls,B-person O O O O O O,9 0 0 0 0 0 0
+579,"So , Hela wants them not to have a dark lord , but to have a queen , not dark but beautiful and terrible as the dawn . . . Treacherous as the sea . . . Stronger than the foundations of the earth . . .",O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+580,"Apple products should be cheap af , if this is what workers get paid & endure , but instead they ' re expensive",B-corporation O O O O O O O O O O O O O O O O O O O O O O,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+581,"Sensacional ! ! But , what happens later when the phone is turned on again ?",O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+582,WE DID IT REDDIT !,O O O B-group O,0 0 0 5 0
+583,"When he was being chased by the black goop things I was sitting there like , "" daSI RUN RUN RUN "" It ' s from a K-Pop band called BTS you should check them out ok then ' ll be going",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-group O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 0 0 0 0 0 0 0 0 0 0
+584,https : / / wn . nr / hSrCCL < < < MASSIVE GIVEAWAY,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+585,They would have to pay me to climb that many steps just to get a view . Me + helicopter = Much easier .,O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+586,Rabbits die everyday B . ( While munching on chips ) - Camron,O O O B-person I-person O O O O O O O B-person,0 0 0 9 10 0 0 0 0 0 0 0 9
+587,Captions 1 : 09,O O O O,0 0 0 0
+588,They should do R 8 vs Challenger,O O O B-product I-product O B-product,0 0 0 11 12 0 11
+589,too be honest watching adam win is boring . . . . they should fuck him more,O O O O B-person O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+590,hi my name is Ruben to like from Ruben from Minecraft story mode,O O O O B-person O O O B-person O B-creative-work O O,0 0 0 0 9 0 0 0 9 0 3 0 0
+591,"Try conditioner for shaving your legs , it works amazing . I think it ' s so expensive to shave with this oil , I love to use it on my body instead . Wow by the way where is your vanity / dressing table from ?",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+592,the only thing Finland has is poets of the fall .,O O O B-location O O O O O O O,0 0 0 7 0 0 0 0 0 0 0
+593,"healthier fried chicken , clean coal . . . . . are we blind or ignorant watching Lucas ' shiny greasy fingers and still think that ' s healthier ?",O O O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+594,"Mom , Dad , All I See is Concrete . . . Are We Almost There Yet ?",O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+595,"So Shima still is n ' t back , huh ? . . . Please Shima come back you are my favorite ! : (",O B-person O O O O O O O O O O O O O B-person O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0
+596,Why do I get the feeling this could have been an advert in Grand Theft Auto its hilarious ! XD,O O O O O O O O O O O O O B-creative-work I-creative-work I-creative-work O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 3 4 4 0 0 0 0
+597,"Great video Shan ! Hope you and Hamish had a really great time on your trip , I ' m so sad , I did not make make the meet and greet as I was out of town . Looks like you guys had so much fun ! Love ya both ! !",O O B-person O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+598,Willie Nelson will always be a true legend and still making good music at 84 years old,B-person I-person O O O O O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+599,That Eclipse Spyder thoo . . love at first sight ! !,O B-product I-product O O O O O O O O O,0 11 12 0 0 0 0 0 0 0 0 0
+600,Themba is obsessed,B-person O O,9 0 0
+601,Why are you not talking about Trump using the White power hand signal . # NotOk,O O O O O O B-person O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0
+602,Narrator Sucks ! Are they teaching female anchors to sound like valley girls now ?,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+603,Wait simon wears glasses ? ? ? ?,O B-person O O O O O O,0 9 0 0 0 0 0 0
+604,When you order deconstructed car at the MCM restaurant,O O O O O O O B-location I-location,0 0 0 0 0 0 0 7 8
+605,"Jaime please i need help , google pixel or galaxy s 8 ? i trust you .",B-person O O O O O B-product I-product O B-product I-product I-product O O O O O,9 0 0 0 0 0 11 12 0 11 12 12 0 0 0 0 0
+606,So fitting that Bodega was a shit detective .,O O O B-person O O O O O,0 0 0 9 0 0 0 0 0
+607,Plus ? Seriously ? Jesus you ca n ' t even think of a name by yourselves . . . . . . . . . .,O O O O B-person O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+608,it ' s show time all guys wait for it to bang jai rebelism # Jai prabhas,O O O O O O O O O O O O B-person I-person O B-person I-person,0 0 0 0 0 0 0 0 0 0 0 0 9 10 0 9 10
+609,Proof that Travis scott sold his soul to the devil 😂 😂,O O B-person I-person O O O O O O O O,0 0 9 10 0 0 0 0 0 0 0 0
+610,Nice of the jerk who cross checked him upside the head to come see if he ' s ok . Was n ' t it ?,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+611,OMFG WHY THIS SHIT IS 1 S IN TRENDING ? OMFG REMOVE THIS SHIT !,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+612,Bruh she was slick mad I would be mad Lol 😂 😂 😂 😂 😂 😂 😂,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+613,"5 : 07 "" chill "" i . e Lock off your motive with the car . LMAOO ! !",O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+614,GIVE IT TO HIM ! ! ! !,O O O O O O O O,0 0 0 0 0 0 0 0
+615,Black women are the WORST DRIVERS in the UNIVERSE .,O O O O O O O O B-location O,0 0 0 0 0 0 0 0 7 0
+616,"Im waiting for you to get the Xiaomi Mi 6 , really curious on how it will survive your unrealistic yet very justifiable torture test",O O O O O O O B-product I-product I-product O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 11 12 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+617,Dumbass mo does n ' t know how to throw a football,O B-person O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0
+618,Make 2017 the year of POCs in lead roles please,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+619,"Herge ' s rocket ' designs ' were pretty similar to what spacex is doing . . . so I ' m guessing this idea is pretty old , good on him making it work tho !",B-corporation O O O O O O O O O O O B-corporation O O O O O O O O O O O O O O O O O O O O O O O O,1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+620,"I remember the beginning music from this old movie "" The Three Stooges "" ah . . . Good movie . . .",O O O O O O O O O O B-creative-work I-creative-work I-creative-work O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 3 4 4 0 0 0 0 0 0 0 0 0 0
+621,"Who else was fanboying out of their fucking mind and yelling "" YES ! YES ! YES ! "" at the screen when Jack was transformed into his classic self and got his sword back ?",O O O O O O O O O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+622,""" what age can babies fight for the death "" Lmao",O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+623,Best . Francis . Ever . Also . . . everyone at Nintendo corporate should be forced to watch this .,O O B-person O O O O O O O O O B-corporation I-corporation O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 1 2 0 0 0 0 0 0 0
+624,"I like Mal ' s blonde hair with the purple tips , but I absolutely LOVE her purple hair 💜 💜 💜 💜 💜 💜 💜 💜",O O B-person O O O O O O O O O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+625,YOU NEED TO TELL ME WHERE YOU GOT EVERYTHING IN YOUR ROOM,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+626,SO obsessed with Girl Boss- watched them all in like 3 days hahah ! so funny !,O O O B-creative-work I-creative-work O O O O O O O O O O O O,0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0
+627,audi mercedes bmw,B-product I-product I-product,11 12 12
+628,"Great animation mate , i am giving you a like , but next time try to work a little bit harder on the story itself . It ' s not bad , but it can be better : )",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+629,Is it just me or is this along with Saturday Night Live just not funny like it used to be . Like the jokes were normally on point about Presidents but now they ' re weak at best .,O O O O O O O O O B-creative-work I-creative-work I-creative-work O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 3 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+630,DJ Khaled looks exactly like Cartman from south park,B-person I-person O O O B-person O B-creative-work I-creative-work,9 10 0 0 0 9 0 3 4
+631,The only reason why Lil Yachty does n ' t remember the last time he was wrong because hes a crack head .,O O O O B-person I-person O O O O O O O O O O O O O O O O O,0 0 0 0 9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+632,Wish it was on June 15 2017,O O O O O O O,0 0 0 0 0 0 0
+633,Trump will make the Universe great again .,B-person O O O B-location O O O,9 0 0 0 7 0 0 0
+634,WTF is going on,O O O O,0 0 0 0
+635,"I can see Trump saltmining Inc . had discovered another source , this comment section !",O O O B-corporation I-corporation I-corporation O O O O O O O O O O,0 0 0 1 2 2 0 0 0 0 0 0 0 0 0 0
+636,I was there LOL did you go on the big rides like saw swarm,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+637,so if detta copy why fagtel no tek back wey im copy break im down u pussy face plaza fans u tink a flopcorn fishmarco fagylee are fasicka . it ' s a gully detta 🌎,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+638,Love this . It ' s great to see players doing this like this . From a United fan .,O O O O O O O O O O O O O O O O O B-group O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 0
+639,sml idea : Codys real parents,O O O B-person O O,0 0 0 9 0 0
+640,Cant you dissolve the plastic that goes around the charging coil and replace it with a clear plastic instead ? Or just get a replacement clear coil ?,O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+641,Who Ships Noah and Courtney,O O B-person O B-person,0 0 9 0 9
+642,"I clicked on this out of Boredom and ended up loving every second of it hahah "" who put that there ? "" Lol holy shit that bastard is funny",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+643,Plz get some Fidget spinners ( btw I have a rainbow one : D ),O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+644,Did n ' t know they were all Canadian,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+645,Youre younger than my parents ; l,O O O O O O O,0 0 0 0 0 0 0
+646,I do n ' t see how Kennedy is not the number one paid country singer he is amazing,O O O O O O O B-person O O O O O O O O O O O,0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+647,"Jaiden , you are so beautiful . i love you . * virtual hug *",B-person O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+648,"it ' s only a matter of time until we get the Heidi break up video into the full "" I ' ve loved Becca all along """,O O O O O O O O O O O O B-person O O O O O O O O O O O B-person O O O,0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0
+649,but he aint kobe,O O O B-creative-work,0 0 0 3
+650,A lot has changed since 1956 ! Those mules took up a lot more of the trail when my scout troop walked the trail !,O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+651,"Fuck that rag bag "" newspaper "" murderer of dead ppl fuj that man lost a lot of respect for u - 1 sub + 1 dislike not welcome in Merseyside or the United Kingdom for that matter",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-location O O B-location I-location O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 0 7 8 0 0 0
+652,that Bagdanovich part I rewind 3 times . LMFAO,O B-person O O O O O O O,0 9 0 0 0 0 0 0 0
+653,Dr . Cox still hittin em with some heavy life lessons,B-person I-person I-person O O O O O O O O,9 10 10 0 0 0 0 0 0 0 0
+654,Where ' s Kishan ?,O O O B-person O,0 0 0 9 0
+655,"the movie its not bad , eyin omo eda adamo , won fi enu gba je , kudos to the crews , let us appreciate there efforts , thanks for the upload .",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+656,yeah but conor makes more than anyone like a million . conor makes millions for a fight .,O O B-person O O O O O O O O B-person O O O O O O,0 0 9 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0
+657,"I think # 5 is inspired by "" Who ' s on first ? """,O O O O O O O O B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work O,0 0 0 0 0 0 0 0 3 4 4 4 4 4 0
+658,this makes me EXTREMELY uncomfortable . . . like wow lmfao,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+659,"Could you guys go to Ipswich , QLD",O O O O O B-location I-location I-location,0 0 0 0 0 7 8 8
+660,"Beauty and the Beast live action was great . . . on par with the original , if not better .",B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work O O O O O O O O O O O O O O O O,3 4 4 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+661,We definitely need more drugged out Coyote Crib videos this was amazing,O O O O O O B-creative-work I-creative-work O O O O,0 0 0 0 0 0 3 4 0 0 0 0
+662,Beyoooooond excited to have you in my life everyday this month ! ! !,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+663,i love a good Epic Mickey joke . lovin ' it .,O O O O B-product I-product O O O O O O,0 0 0 0 11 12 0 0 0 0 0 0
+664,always good to see someone from englewood doing good for themselves ! instead of ending up sucking dick for some roxys or meth 😂,O O O O O O B-location O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+665,I wish I had even just a vestige of the life you live . Not easy to chase your dreams ; giving up on mine . Congrats man . That ' s freakin awesome .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+666,Loved this vlog ! Please do more decluterring vlogs xx,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+667,Jason ' s so fucking rude to that girl ? ? ?,B-person O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0
+668,"Why is this not hot ? Mean jamHere ! T . i with the political veiw , great song ! Chur",O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+669,hey deji make a vidoe on this new fidget thing called a fidget spinner so do a vidoe on it while u try to do tricks with it,O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+670,Had to replay haha,O O O O,0 0 0 0
+671,But when you throw a slinky on earth it also experiences 0 G but just do n ' t stay in the air as long ( obviously ) . that was a waste of a 22 seconds .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+672,"Do something STAR WARS for May 4 . Oh , and Pat . May the forth be with you !",O O B-creative-work I-creative-work O O O O O O O B-person O O O O O O O O,0 0 3 4 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0
+673,RIP CHIEFS .,O B-group O,0 5 0
+674,J . cole is a Living Legend . 🙏,B-person I-person I-person O O O O O O,9 10 10 0 0 0 0 0 0
+675,Ariana ' s voice seems like it has matured a little .,B-person O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0
+676,Ya see people ? Most musicians have been pushing themselves years before they get big . I ' m no fan of Sheeran but he has obviously worked really hard,O O O O O O O O O O O O O O O O O O O O O O B-person O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+677,1 : 10 Percy the mass-murderer holy fuck .,O O O B-person O O O O O,0 0 0 9 0 0 0 0 0
+678,If only Childish Gambino was on the track and in the vid !,O O B-person I-person O O O O O O O O O,0 0 9 10 0 0 0 0 0 0 0 0 0
+679,"I miss Rusty in this video , but Carl definitely grew on me in the 16 minutes and 35 seconds we spent with him .",O O B-person O O O O O B-person O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+680,where ' s kishan ?,O O O B-person O,0 0 0 9 0
+681,This is amazing ! Great Work ! Im a design student myself and use Keyshot for my rendering . What do you use for your renderings and animations ?,O O O O O O O O O O O O O O B-product O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+682,The best The Voice winner !,O O B-creative-work I-creative-work O O,0 0 3 4 0 0
+683,_ Some say hes still hanging in there _,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+684,I ' m blown away people actually get rid of the pox / papers . Good for him - he deserves every penny and more .,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+685,Did anyone look at the lyrics and think their talking about the band itself,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+686,i wish that Tesla will rise and rise . they want a better future for everyone . this is my opinion,O O O B-corporation O O O O O O O O O O O O O O O O O,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+687,I would like to enter the giveaway ! Thank you !,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+688,How does MaMlambo cook something for Nosipho when she is in a coma ?,O O B-person O O O B-person O O O O O O O,0 0 9 0 0 0 9 0 0 0 0 0 0 0
+689,rick and Morty !,B-creative-work I-creative-work I-creative-work O,3 4 4 0
+690,I would love to see a full eye makeup with your palette ! ! I own it and I love it so much ! ! ( Excuse my English ! ) 😅 😘,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+691,that ' s a big Pac- Man,O O O O O B-creative-work I-creative-work,0 0 0 0 0 3 4
+692,amy schumer trying to get in at every sentence is awful . . . . but she clearly could n ' t remember any other comedians jokes,B-person I-person O O O O O O O O O O O O O O O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+693,"Great variety of shots covered in this video ! Very comprehensive , well done !",O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+694,hol ' up . something ' s not adding up .,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+695,"I wish the reporter stressed on trump about something useful . . like social service , people ' s safety , health , etc . . . trump you are awesome . . you do n ' t dodge . . you speak what you have in mind . . .",O O O O O O B-person O O O O O O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+696,Rudy is the modern MysteryGuitarMan,B-person O O O B-person,9 0 0 0 9
+697,U forgot the optical drive .,O O O O O O,0 0 0 0 0 0
+698,I remember back in the 1700 s no one was fighting to get o the planes . Wtf happened t society ? !,O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+699,Please will you do an updated skincare video ! Thanks xx,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+700,Alan Watts 💖,B-person I-person O,9 10 0
+701,This was wonderful ! Ca n ' t wait to see what great things you bring next .,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+702,"Dreymond , so much better player than LeQueen , complete pkg",B-person O O O O O O B-person O O O,9 0 0 0 0 0 0 9 0 0 0
+703,"i love you momo you are soooo beautiful sweet , cute , lovely women in the world i am 10 year old",O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+704,7 Transformer movies ? * pulls a gun at my head *,O B-creative-work I-creative-work O O O O O O O O O,0 3 4 0 0 0 0 0 0 0 0 0
+705,"As I sit here and contemplate moving back in with my parents , this is actually depressing . Funny AF , but I ' m crying as I ' m laughing . Do they have an emoji for that ?",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+706,And once again the regular RWBY series is pushed back another year . . . again .,O O O O O B-creative-work I-creative-work O O O O O O O O O O,0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0
+707,I live in NJ so i went to Kingda Ka,O O O B-location O O O O B-location I-location,0 0 0 7 0 0 0 0 7 8
+708,this happened yesterday . . . . he said Holy shit 😂 😂,O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0
+709,alex when you two come to philippines ? 😊,B-person O O O O O B-location O O,9 0 0 0 0 0 7 0 0
+710,Finding Bigfoot in a nutshell,B-creative-work I-creative-work O O O,3 4 0 0 0
+711,Wow ! Tiana ' s mummy ' s cake looked really yummy and my favourite part was when Tiana ' s daddy fell over on the cake because it made me laugh 😀 😀,O O B-person O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+712,"Youtube finally recommended me something good . After watching this I had to Subscribe , and turn the notifications on . This kind of information , is priceless .",B-product O O O O O O O O O O O O O O O O O O O O O O O O O O O O,11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+713,Paw Patrol and Friends Electrocuted In The Pool Party !,B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work,3 4 4 4 4 4 4 4 4 4
+714,"You should react to Musicallys with Tanner , then make one together afterwards !",O O O O B-creative-work I-creative-work I-creative-work O O O O O O O,0 0 0 0 3 4 4 0 0 0 0 0 0 0
+715,Wait wat if the wood had a splinter and ur using ur penis .,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+716,OMG YES YES YES YES YES YES YES !,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+717,What Would Happen If The Earth Suddenly Disappeared ? what would happen to all the space stations ?,O O O O O B-location O O O O O O O O O O O O,0 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0 0 0
+718,They should have a tri tip feast since theyre in cali,O O O O O O O O O O B-location,0 0 0 0 0 0 0 0 0 0 7
+719,Hit the like button Great person of punjabi music industry,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+720,Goodbye monetization ! # 1 on trending,O O O O O O O,0 0 0 0 0 0 0
+721,I swear I thought that was a throwback of Bindi Irwin !,O O O O O O O O O B-person I-person O,0 0 0 0 0 0 0 0 0 9 10 0
+722,whats the song called when brett gets kissed lmao,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+723,Is it me or did elmo sound like a car locking,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+724,Kapil very nice,B-person O O,9 0 0
+725,I swear freddie laughs at everything,O O B-person O O O,0 0 9 0 0 0
+726,Economics give me a headache,O O O O O,0 0 0 0 0
+727,Miranda is the best . Her writing performance and keeping it together skills are EPIC,B-person O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+728,Zac Efron ' s face is slowly turning into a perfect square,B-person I-person I-person I-person O O O O O O O O,9 10 10 10 0 0 0 0 0 0 0 0
+729,Love how much we got to see Jon on this blob < 3 and when he gave you the ring . . mi Corazon ! ! ! it ' s the little things !,O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+730,Angus Buchan came to my school last year to pray for rain,B-person I-person O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0
+731,But Morales is a black spiderman,O B-person O O O B-creative-work,0 9 0 0 0 3
+732,Grace sibei cute sia look like Dora the Explorer .,B-person O O O O O B-person I-person I-person O,9 0 0 0 0 0 9 10 10 0
+733,Drop a thousand of these on Daish,O O O O O O B-group,0 0 0 0 0 0 5
+734,iam looking for 10 serious business investment people and they can earn monthly 500 aed - 5000 aed .,O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+735,why did a third tower fall on September the 11 th 2001 ? * Gotcha *,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+736,"Super video , keep it up . We look with pleasure !",O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+737,I ' ve noticed that I love A 24 movies .,O O O O O O O B-corporation I-corporation O O,0 0 0 0 0 0 0 1 2 0 0
+738,I need those AirPods lol,O O O B-person O,0 0 0 9 0
+739,What you see with Casey is what you get . He is himself in everything he does . That is why he is gold !,O O O O B-person O O O O O O O O O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+740,"This songs makes me hit gym , I am in shape by the way and of course Round is a shape O",O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+741,This is just a info about Deadpool . Most of this shit you can find on a wiki .,O O O O O O B-creative-work O O O O O O O O O O B-creative-work O,0 0 0 0 0 0 3 0 0 0 0 0 0 0 0 0 0 3 0
+742,"@ 1 : 53 "" I got a walker how bout dat ? ! "" LOLOLOLOLOLOLOLOLOLOLOLOLOL",O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+743,"Check out "" Critic - On My Way "" the video is ridiculous , inspired by paul walker",O O O B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work O O O O O O O O B-person I-person,0 0 0 3 4 4 4 4 0 0 0 0 0 0 0 0 9 10
+744,I have a joke Cory : kindergarten ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! Moi : chill dude croy : aaaaaaaaaaaaaaaa ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !,O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+745,Awesome video sir your narration and vocabulary is just exquisite . Just love your reviews . I do n ' t watch any single pocketnow video just because you are n ' t narrating it . Keep up the good work sir .,O O O O O O O O O O O O O O O O O O O O O O O O B-corporation O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+746,"You should put "" Laurex "" on the zipper one ) : 3",O O O O B-person O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0
+747,"amy schumer is all about self pity just because she is a woman . get over your self you cow , you ' re not funny anymore .",B-person I-person O O O O O O O O O O O O O O O O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+748,Fuck those filthy muslims,O O O O,0 0 0 0
+749,S 8 strong in front and back bad,B-product I-product O O O O O O,11 12 0 0 0 0 0 0
+750,"Great Video , Liked , how about a laptop spinner !",O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+751,act one lol . go and bang onto people if the uncle is me i will punch him in the cock so rude / fp Fuck them no discipline by both parent,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+752,Thank you ! ! !,O O O O O,0 0 0 0 0
+753,"Exciting and new car smell . Enjoy , Sarah .",O O O O O O O O B-person O,0 0 0 0 0 0 0 0 9 0
+754,"Loey , do you not have any more personal paranormal experience stories ?",B-person O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0
+755,"Me : W- i-c-k-e-d ! Mom : Good , sweetie ! You are great at spelling .",O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+756,What a genius invention . Basically like running straight pipes . Or when the cops are around just close it up . . Sounds like a nascar,O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+757,"Video does not say anything about casaulties , I just hope all people survived .",O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+758,This is not Gorillaz,O O O B-group,0 0 0 5
+759,U guys should do a fidget spinner vid,O O O O O O O O,0 0 0 0 0 0 0 0
+760,Discovery Island video ?,B-location I-location O O,7 8 0 0
+761,breaks the hood latch of the SLR,O O O O O O B-product,0 0 0 0 0 0 11
+762,Where are the Martinez twins,O O O B-group I-group,0 0 0 5 6
+763,HIS VOICE IS EVERYTHING,O O O O,0 0 0 0
+764,"I ' m sorry but I do want my Federal Government to care about my health ! What , should I move to North Korea in order to get some attention Mr . President ?",O O O O O O O O O O O O O O O O O O O O O O O B-location I-location O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 8 0 0 0 0 0 0 0 0 0 0
+765,Guys I swear I just got . $ 1566 . free . money from this amazing website : ( just type in g 00 gle ) = > * _ freeppalmon xyz _ *,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+766,Was there a time he never looked old ? lol,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+767,Father of all bombs takes second place to Mother of all bombs . . . remember never mess with the fury of an angry mother / mother bear .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+768,This guy needs to shut up or get his channel will get shutdown … so much with the Constitution,O O O O O O O O O O O O O O O O O B-creative-work I-creative-work,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 4
+769,"I love your voice , Kate , and love your channel , keep up the NICE work , guys .",O O O O O B-person O O O O O O O O O O O O O O,0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+770,omg poor emily ! ! ! ! plz can I get pinned,O O B-person O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0
+771,What Will Happen To Ice Cream If You Put Liquid Nitrogen in it ? like if you agree,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+772,Cory please play this Again ? I ' m enjoying this series so far,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+773,That episode is Finnish-ed .,O O O O O,0 0 0 0 0
+774,I hate the god damn dog filter,O O O O O O O,0 0 0 0 0 0 0
+775,4 : 30 Ammm I apologize . . . . I planned to kill you but you survived .,O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+776,Where was Freddy,O O B-person,0 0 9
+777,"Happy New year Amber , I love your videos of your master as you catch him . I am now a member of the Vizsla Face Book page and with luck have the friend ship of a Vizsla this year to run with me .",O O O B-person O O O O O O O O O O O O O O O O O O O O O B-product I-product O O O O O O O O O O O O O O O O O O,0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+778,"i noticed desi likes to say "" boujee "" now 😂",O O B-person O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0
+779,And the Apple home v 2 is coming soon too ! Its almost like they ' re not dick-riding each other ooooh wait,O O B-product I-product I-product I-product O O O O O O O O O O O O O O O O O,0 0 11 12 12 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+780,Fucking hell That ' s awesome Fucking MP 5 floooowwwww bang Kendrick !,O O O O O O O B-product I-product O O B-person O,0 0 0 0 0 0 0 11 12 0 0 9 0
+781,it ' s a nice Video 👍 like and Abbo you gott 👍,O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0
+782,Kelsey you should die your hair the color it was when you first met Ollie,B-person O O O O O O O O O O O O O B-person,9 0 0 0 0 0 0 0 0 0 0 0 0 0 9
+783,I ca n ' t believe how beautiful that looks . Just fantastic ! ! Nice job !,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+784,Where is KK,O O B-person,0 0 9
+785,Lol this video had me LMAO ! 😂 😂 😂,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+786,"Yeah , but they are no "" Tyler ' s Waffles "" waffles .",O O O O O O O B-creative-work I-creative-work I-creative-work I-creative-work O O O,0 0 0 0 0 0 0 3 4 4 4 0 0 0
+787,Looks like this foot it died before Jesus .,O O O O O O O B-person O,0 0 0 0 0 0 0 9 0
+788,YES YANDERE SIM !,O O O O,0 0 0 0
+789,reminds me of La La Land,O O O B-creative-work I-creative-work I-creative-work,0 0 0 3 4 4
+790,Make gun powder from scratch,O O O O O,0 0 0 0 0
+791,"Where are my testicles , Summer ?",O O O O O B-person O,0 0 0 0 0 9 0
+792,full of algae,O O O,0 0 0
+793,This is very good advice for anyone who works for a non-profit . Thank you SO much for posting this video !,O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+794,"Are there any Trump supporters here and if so , please state your reasons you support him ?",O O O B-person O O O O O O O O O O O O O O,0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+795,Back AirPods,O B-product,0 11
+796,BEST OF RANBIR,O O B-person,0 0 9
+797,Please upload some random videos so we can view it and give you money : D We need to support you so please upload : D,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+798,"the mother of all bombs is the "" Tsar """,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+799,This is just great ! Please do more Braiden Slouching,O O O O O O O O B-creative-work I-creative-work,0 0 0 0 0 0 0 0 3 4
+800,Directed by LSD . . .,O O B-person O O O,0 0 9 0 0 0
+801,Things are starting to get ' Ray Bradbury- ish ' .,O O O O O O B-person I-person O O O,0 0 0 0 0 0 9 10 0 0 0
+802,Worlds destiny sits on OUR shoulders . When will we start to take it back ?,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+803,""" please do n ' t fire me you cucks "" LMFAO",O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+804,ohh he said the n word said tana I ' m calling the police bich plz 😑,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+805,Link should not hold knives or dogs . What ' s with all that excessive rubbing ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? / / /,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+806,Damn we finally get a Black héroe,O O O O O O O,0 0 0 0 0 0 0
+807,Can I Have 2 Normal Plastic fidget spinners,O O O O O O O O,0 0 0 0 0 0 0 0
+808,I am so proud of the Jamaican Squad ! ! ! ! These young ladies are sensational ! ! ! ! Thanks girls - you are simply the best ! !,O O O O O O B-group I-group O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 5 6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+809,She will serve 2 years in a minimum security Honor camp very rarely does anyone serve the first number of a sentence .,O O O O O O O O O B-location I-location O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 7 8 0 0 0 0 0 0 0 0 0 0 0 0
+810,Car Loader for Kids and Children,B-product I-product I-product I-product I-product I-product,11 12 12 12 12 12
+811,"Guys , i know black lives matter but they have to die first . Still . Always .",O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+812,this is n ' t paper Mario finish a series you attention deficit dill holes,O O O O O B-creative-work I-creative-work O O O O O O O O,0 0 0 0 0 3 4 0 0 0 0 0 0 0 0
+813,Teared up and I do n ' t even like kids . Because : Humanity,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+814,I love Vader ' s entrance . It makes the entire video worth watching !,O O B-person O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+815,STARVIN MARVIN,B-person I-person,9 10
+816,Simple but so effective teaser trailer . . . . Im all hyped up now ! !,O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+817,Amanda is in love with him the moment he stepped into the stage check the way she stares at him,B-person O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+818,"Ann is one of those heartless , rich white men conservatives who talk out of their asses .",B-person O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+819,Every Minecraft ever What if Minecraft were . . .,O B-creative-work O O O B-creative-work O O O O,0 3 0 0 0 3 0 0 0 0
+820,hey titi nice video,O B-person O O,0 9 0 0
+821,Did n ' t Riceball have a different owner in the walking your cat video ?,O O O O B-person O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+822,Like Bubble Boy - - except with a girl . Bubble Chick .,O B-person I-person O O O O O O O B-person I-person O,0 9 10 0 0 0 0 0 0 0 9 10 0
+823,I request to see a reaction tO DJ Switch Now or Never ft KWESTA and other artists,O O O O O O O B-person I-person B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work,0 0 0 0 0 0 0 9 10 3 4 4 4 4 4 4 4
+824,yea tanner do another hide and seek but dont name it the new house,O B-person O O O O O O O O O O O O,0 9 0 0 0 0 0 0 0 0 0 0 0 0
+825,When is the Youtube Fanfest gonna happen ? 😃,O O O B-product O O O O O,0 0 0 11 0 0 0 0 0
+826,I missed it . Just had ribs finish in the Q when I dropped a knife on a major artery .,O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+827,Im sure you may build it too guys . Just look for woodprix page and build it too .,O O O O O O O O O O O O B-product O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0 0 0 0
+828,"OMG THANK YOU TO DO THIS , I would like won the Jet Black Airpods .",O O O O O O O O O O O O B-product I-product I-product O,0 0 0 0 0 0 0 0 0 0 0 0 11 12 12 0
+829,When will we get that Filthy Frank reaction ?,O O O O O B-person I-person O O,0 0 0 0 0 9 10 0 0
+830,My hole school is hyped because ever since he came here Iowa started to get popular,O O O O O O O O O O O B-location O O O O,0 0 0 0 0 0 0 0 0 0 0 7 0 0 0 0
+831,Bravo ! Funny ! : ),O O O O O O,0 0 0 0 0 0
+832,The fuckin kendrick reference,O O B-person O,0 0 9 0
+833,My dog was fast asleep and then heard Jpeg cry and it woke her up . Now she wants to leave the room . Lol,O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+834,""" GET YOUR HEAD DOWN AND KEEP MOVING ! "" That part brings me back to the old days of COD and gives me goosebumps",O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+835,"you gotta love the cavs ' camaraderie , it ' s great to see the big three gell , especially kevin love",O O O O B-group O O O O O O O O O O O O O O O B-person O,0 0 0 0 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+836,You are not bad with Takoyaki . Great video !,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+837,"lol singaporeans should kill each other off , bunch of uncivilised donkeys , if they try this stunt in the U . S , they will get a headshot free of charge courtesy of being a bitch 😆",O O O O O O O O O O O O O O O O O O O O B-location I-location I-location O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 8 8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+838,"Upcoming the fight of the decade , Canelo Vs Julio César Jrs . Who will win ?",O O O O O O O B-person O B-person I-person I-person O O O O O,0 0 0 0 0 0 0 9 0 9 10 10 0 0 0 0 0
+839,Aussie faggot and gay cancer patient in remission play with cocks .,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+840,Omg you craft better then me 😥 . so cool 😀,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+841,This is a perfect Mother ' s day gift just to have her children back . I ' m so happy for her !,O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+842,"I know they were aliens and are n ' t real , but we need the adipose pills from Doctor Who , they actually worked , and the adipose are really cute XD",O O O O O O O O O O O O O O O O O O O B-creative-work I-creative-work O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0
+843,"This IS amazing . Sad for me as I do n ' t have a cat anymore , another is on my list 100 %",O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+844,This is amazing . Praise His holly name 👐 👏,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+845,"malume freddy l love you , kkkkkkk dintle imali dololo . . . . . YV and romeo my favorite people good matching team .",B-person B-person O O O O O O O O O O O O O O O B-person O O O O O O O,9 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+846,i am a jake pouler its every day bro,O O O B-person I-person O O O O,0 0 0 9 10 0 0 0 0
+847,"Do n ' t mean to be rude , but you should do some actual research , the amount of repetion and misinformation is annoying . Please consider making some changes . No hate , just criticism : )",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+848,"The pitch in your voice , what ' s going on ? Had to stop the video .",O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+849,want a 18 + then sing up http : / / links . report / track / ? oid = 20 & uid = 17,O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+850,# ShareTheLove,O O,0 0
+851,Please add iranian vidio,O O O O,0 0 0 0
+852,Plz can I have the black airpods,O O O O O B-product I-product,0 0 0 0 0 11 12
+853,How to avoid the akwardness when getting rick rolled : Step 1 : Smile and start dancing Step 2 : dance your way out of the room,O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+854,Please sub to me it would mean alot,O O O O O O O O,0 0 0 0 0 0 0 0
+855,Idk why but this guy comes across as an asshole to me,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+856,Hey coyote I have a 70 inch tv,O O O O O O O O,0 0 0 0 0 0 0 0
+857,"its is so funny looking at coments and seeing a ton of comments about noodle the like "" dares coments Noodles dancing is so nauthureal its just graet and ya",B-person O O O O O O O O O O O O O O O O O O O B-product O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 0 0 0 0 0 0 0 0 0
+858,Damn Athenas daughter is sexy af,O B-person O O O O,0 9 0 0 0 0
+859,Katy had to put her brush down to Morn desi ' s brush loss,B-person O O O O O O O B-person I-person O O O O,9 0 0 0 0 0 0 0 9 10 0 0 0 0
+860,Great to see Isaiah in good spirits !,O O O B-person O O O O,0 0 0 9 0 0 0 0
+861,Lauren you should have eye drops and flonase nasal spray,B-person O O O O O O B-product I-product I-product,9 0 0 0 0 0 0 11 12 12
+862,how anyone can prefer a V 6 over a Straight 6 is beyond me . . . . SUCH a nice sound !,O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+863,Make more if you like if you agree,O O O O O O O O,0 0 0 0 0 0 0 0
+864,Um it ' s just music . You people are taking it way too personal . Ishawna did an OK song but this diss was fire 🔥 🔥 🔥 🔥 🔥 it ' s a money making industry and clearly suck pussy nah do road . So relax and have a good listen .,O O O O O O O O O O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+865,wtf these niggas snappin 😥 😥 feel sorry for the upcomming artist # QC fuck niggas,O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+866,This would have been a lot better if Bee was n ' t so annoying,O O O O O O O O B-person O O O O O O,0 0 0 0 0 0 0 0 9 0 0 0 0 0 0
+867,I wonder if iDubbbz just plays with this when he ' s not filming .,O O O B-person O O O O O O O O O O O,0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+868,Muselk is the best : D Sexy junkrat ftw,B-person O O O O O O O O,9 0 0 0 0 0 0 0 0
+869,rip in pieces Ryzen,O O O B-person,0 0 0 9
+870,I can only imagine how happy you must have been to find out you were pregnant ! My husband and I have been trying for 15 months ( I have PCOS ) and whenever I find out I ' m pregnant ' ll probably fall apart haha .,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+871,Archakam Teaser Darling Fans,B-person O B-creative-work O,9 0 3 0
+872,No rate dah song total fuckry ishawna tink a hip hop dis song nah go mek u get no popularity in dancehall head sick bout man fe nyam lame any party me dah n dis play a instant exit,O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+873,My name is Nathan,O O O B-person,0 0 0 9
+874,T . I . Quit inciting violence you ai n ' t helping the situation . . . or are you using these shootings for something to rap about ? that ' s janky Bro . SmH,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+875,"If my lip reading is as accurate as I think it is , I believe the old man whispered BS at the 3 : 10 mark .",O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+876,Why d . v . a - . -,O O O O O O O O O,0 0 0 0 0 0 0 0 0
+877,How come Natalia ' s sister is never in the vlog ? ? ?,O O B-person O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0
+878,"4 year old video trending ? Shut up people , the trending system is not broken .",O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+879,I ' m looking at my Casio and sighing disappointedly .,O O O O O O B-product O O O O,0 0 0 0 0 0 11 0 0 0 0
+880,What I never understood about the ' depopulation secret agenda ' is if that is the goal why not just make contraception free and fast track RISUG and then do a massive family planning / sex education media blitz ?,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+881,Leeds fan I I come here for the Laughs,B-group O O O O O O O O,5 0 0 0 0 0 0 0 0
+882,obama is so cool,B-person O O O,9 0 0 0
+883,Thank you Joan & K Choi for these awesome helpful video ! ! ! ☺ ️ 🙆,O O B-person O B-person I-person O O O O O O O O O O O,0 0 9 0 9 10 0 0 0 0 0 0 0 0 0 0 0
+884,does NOT work on update,O O O O O,0 0 0 0 0
+885,I Cant Believe This Is On The Trending Tab WHen Its From 2013,O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0
+886,your eyeliner looks good . . i cant ever get a cateye look aceptable and you did a better job han myself,O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+887,JFT 96 NEVER buy the scum,O O O O O O,0 0 0 0 0 0
+888,I swear this is the best Wendy show I ' ve watched . . . funny and want more . . . getting nicky,O O O O O O B-creative-work I-creative-work O O O O O O O O O O O O O O O O,0 0 0 0 0 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+889,""" Wooow . . what part of Jamaica is he from ? "" 😂 😂 😂 😂",O O O O O O O B-location O O O O O O O O O,0 0 0 0 0 0 0 7 0 0 0 0 0 0 0 0 0
+890,OMG YASSSSSSSSSSSSS ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! 1,O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+891,Nothing But Crap news strikes again,B-corporation I-corporation I-corporation I-corporation O O,1 2 2 2 0 0
+892,SKIPPPPPPPPPPPPPPPPPPPPPPPPPP,O,0
+893,Please give me 1 phone,O O O O O,0 0 0 0 0
+894,""" Nice beaver ! """,O O O O O,0 0 0 0 0
+895,"FOR THAT REMY EFFECT- 1 : 40 , Remy hair , shoe n clothes game been a trademark",O O B-person O O O O O B-person O O O O O O O O O,0 0 9 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0
+896,I was knew TI is better thsn a lotta em fake ass poluticians .,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+897,Macy was so mean to Emily I ca n ' t believe she did that,B-person O O O O B-person O B-location I-location O O O O O O,9 0 0 0 0 9 0 7 8 0 0 0 0 0 0
+898,"Hi guys , I have a joke : Why are there Peanuts at a Berry Farm . . . 😂",O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+899,"Great show ; great , great acting and scenery . One of Jim Carrey ' s greatest classics right here .",O O O O O O O O O O O O B-person I-person O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0
+900,I love April,O O O,0 0 0
+901,"I have said "" Is there any food left from that board meeting ? "" about 100 times . Fave .",O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+902,Still my favorite meta af hero : D,O O O O O O O O,0 0 0 0 0 0 0 0
+903,My uncle ' s Galaxy Note 7 blew up much harder,O O O O B-product I-product I-product O O O O,0 0 0 0 11 12 12 0 0 0 0
+904,"Guys , who ' s the guy on the bench ! ?",O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+905,hey gweh u suck pussy like dog STFU,O O O O O O O O,0 0 0 0 0 0 0 0
+906,Silver Falls !,O O O,0 0 0
+907,This is why Fallon is better . Not just shitty Trump jokes . Actual content .,O O O O O O O O O O B-person O O O O O,0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0
+908,This may be Oliver ' s best piece yet .,O O O B-person O O O O O O,0 0 0 9 0 0 0 0 0 0
+909,Save our country .,O O O O,0 0 0 0
+910,wow amazing trailer : D,O O O O O,0 0 0 0 0
+911,i ' ve never been so glad i live in canada,O O O O O O O O O O B-location,0 0 0 0 0 0 0 0 0 0 7
+912,"your a lot braver man than I am lol . I drive a truck to Los Angeles every week , and I wo n ' t stay in Compton . Just sayin",O O O O O O O O O O O O O O O B-location I-location O O O O O O O O O O O B-location O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 8 0 0 0 0 0 0 0 0 0 0 0 7 0 0 0
+913,When white people do it it ' s cultural appropriation but when black people do it it ' s trend setters ? ? ? ? Aight,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+914,Ahh that ' s cute,O O O O O,0 0 0 0 0
+915,ITS OVER 9000,O O O,0 0 0
+916,I love this song . Now if only Del will make a return,O O O O O O O O B-person O O O O,0 0 0 0 0 0 0 0 9 0 0 0 0
+917,If you book and fly with United after seeing the doctor get abused by this company . . . you get what you deserve .,O O O O O O B-corporation O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+918,what happened to shima is shi OK ?,O O O O O O O O,0 0 0 0 0 0 0 0
+919,Every Sci- Fi Ever ! ? ?,O O O O O O O,0 0 0 0 0 0 0
+920,https : / / wn . nr / hSrCCL < < < MASSIVE GIVEAWAY,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+921,The mini dance session tho 😂 😂 😂 happy asf to prank Crissy lol love y ' all 💙,O O O O O O O O O O O O B-person O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0
+922,Hey tanner is your last name actually fox,O B-person O O O O O B-person,0 9 0 0 0 0 0 9
+923,Lil Yachty sounds like he is halfway remedial . This new generation of rap is garbage .,B-person I-person O O O O O O O O O O O O O O O,9 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+924,Oh . . . Koops . . .,O O O O B-creative-work O O O,0 0 0 0 3 0 0 0
+925,Ronaldo FIFA 18 card shooting stats : Shot power : 96 Long shots : 92 Volleys : 89 Jumping : 95 Heading Acc . : 91,B-product I-product I-product I-product O O O O O O O O O O O O O O O O O O O O O O,11 12 12 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+926,And Do draw your comments,O O O O O,0 0 0 0 0
+927,Where ' s Kishan ?,O O O B-location O,0 0 0 7 0
+928,IF You want anigga u go have to send a SWAT team,O O O O O O O O O O B-group O,0 0 0 0 0 0 0 0 0 0 5 0
+929,"So much references in the video shoot : DMX , Busta and I probably miss some other",O O O O O O O O B-person O B-person O O O O O O,0 0 0 0 0 0 0 0 9 0 9 0 0 0 0 0 0
+930,Why mini- DP instead of Thunderbolt 3 - . -,O B-product I-product O O B-product I-product O O O,0 11 12 0 0 11 12 0 0 0
+931,i bet this was the most fun Don Cheadle had in a long time,O O O O O O O B-person I-person O O O O O,0 0 0 0 0 0 0 9 10 0 0 0 0 0
+932,Well since it has Scumlims in this move I will never watch it . Probably a part of the Scumlim brotherhood,O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+933,Cool video ! You made it interesting and fun ! I liked how you included your wife / girlfriend in the video too . : ),O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+934,If you miss speaking French you guys could practice with me !,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+935,"You better drop tonight Ryan , last Cancoon VLOG I watched​was NoBiggieTV ' s and I like watching your videos more , soo upload",O O O O B-person O O B-location O O O B-person O O O O O O O O O O O O,0 0 0 0 9 0 0 7 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0
+936,This looks as entertaining as IASM . Oh well . At least ' ll eat some of the crowd . Flight of Passage should be good though .,O O O O O O O O O O O O O O O O O O O O B-creative-work I-creative-work I-creative-work O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 4 4 0 0 0 0 0
+937,Interesting how Ray was n ' t there . . . But that ' s none of my business,O O B-person O O O O O O O O O O O O O O O O,0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+938,"Wait , do you delete criticism , cuz I saw some comments about how bad your videos are with a lot of likes and now they ' re gone",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+939,i does cant get enough of his videos it shiub be 30 minutes long love when he talks bout trump ah weak,O O O O O O O O O O O O O O O O O O O B-person O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0
+940,Does anyone know where Casey ' s t-shirt at 3 : 03 is from ? Thank you : ) : ),O O O O B-person O O O O O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+941,This is going to be awesome ! Ca n ' t wait for the next episode ! Great work Olan !,O O O O O O O O O O O O O O O O O O O B-person O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0
+942,"I read the title as "" Top 10 Apple products that are designed to fail "" 😳",O O O O O O O O B-corporation O O O O O O O O,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+943,Where did you get the food from and where did you get the barbie dolls from,O O O O O O O O O O O O O B-product I-product O,0 0 0 0 0 0 0 0 0 0 0 0 0 11 12 0
+944,OMG THAT DAB NOOOOOOO 2 : 20,O O O O O O O,0 0 0 0 0 0 0
+945,Is it just me or does Wildcat look like Scarce,O O O O O O B-person O O B-person,0 0 0 0 0 0 9 0 0 9
+946,The lack of Gwil during Taro made me really sad,O O O B-person O B-creative-work O O O O,0 0 0 9 0 3 0 0 0 0
+947,THE KINGS ARE BACK,B-group I-group O O,5 6 0 0
+948,When can we start spreading the Zeitgeist message to Muslim countries ?,O O O O O O B-group O O O O O,0 0 0 0 0 0 5 0 0 0 0 0
+949,WHERE THE HELL IS HE ? ? ?,O O O O O O O O,0 0 0 0 0 0 0 0
+950,Hide and seek,O O O,0 0 0
+951,this trailer was 100 time better then half girlfriend . . ! Dhoni Vs Nehra definitely it ' s a awesome movie . .,O O O O O O O B-creative-work I-creative-work O O O B-creative-work I-creative-work I-creative-work O O O O O O O O O,0 0 0 0 0 0 0 3 4 0 0 0 3 4 4 0 0 0 0 0 0 0 0 0
+952,Incredible film ! Bravo !,O O O O O,0 0 0 0 0
+953,Hasan is a fucking goat lol,B-person O O O O O,9 0 0 0 0 0
+954,Dude I love your chanle so much But the next video,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+955,Nice vid Mabey you can do a give away,O O B-person O O O O O O,0 0 9 0 0 0 0 0 0
+956,Jon is hilarious and you and Des looked beautiful !,B-person O O O O O B-person O O O,9 0 0 0 0 0 9 0 0 0
+957,Superman Kill his self,B-person O O O,9 0 0 0
+958,"sounds like united has put themselves in a very bad situation here lately . CEO might want to start looking for a job at McDonald ' s , as a server .",O O B-corporation O O O O O O O O O O O O O O O O O O O O O B-corporation O O O O O O O,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+959,Remember that in this world any inanimate object could be alive .,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+960,Am Jake you never said goodbye on the ougie bord,B-person I-person O O O O O O B-product B-product,9 10 0 0 0 0 0 0 11 11
+961,This music grasp my heart so strongly . Are they listening their own recording ? The ending made me big smile ! Thank you ! !,O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+962,Nurture his interest on firetrucks . Cutie little one .,O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0
+963,Hands down favourite person to watch on Youtube ! I wish your videos were longer though ! : ),O O O O O O O B-product O O O O O O O O O O O,0 0 0 0 0 0 0 11 0 0 0 0 0 0 0 0 0 0 0
+964,2 : 59 Spammin ' out balls,O O O O O O O,0 0 0 0 0 0 0
+965,I actually respect the ladies at The View for having Coulter on & standing up for free speech despite their own political views .,O O O O O O B-creative-work I-creative-work O O B-person O O O O O O O O O O O O O,0 0 0 0 0 0 3 4 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0
+966,I LOVE ITTTTTTT,O O O,0 0 0
+967,tanner why do you call Taylor tanner some time or is that just me,B-person O O O O B-person B-person O O O O O O O,9 0 0 0 0 9 9 0 0 0 0 0 0 0
+968,Lol the questions were planned . . .,O O O O O O O O,0 0 0 0 0 0 0 0
+969,I ' m gonna go out on a limb here and guess RED IS NOT sponsoring this video . . .,O O O O O O O O O O O O B-corporation O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+970,"Harry got shot in the head in the last movie , now he comes back with an eye patch . * ok * * then *",B-person O O O O O O O O O O O O O O O O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+971,YOOOOOOOOOOO . Are you playing league ?,O O O O O B-product O,0 0 0 0 0 11 0
+972,* do * * you * * you * * know * * how * * to * * do * * this *,O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+973,Finally you ' ve covered this ! Does this mean your Titan AE review is just around the corner too ?,O O O O O O O O O O O B-product I-product O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 11 12 0 0 0 0 0 0 0 0
+974,"04 : 26 "" I have a theory . . . . . . . . "" Does she really believe that ? My Gawd , they ' ve all gone stark raving , full-on loony !",O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+975,I am proud of Bill . He went from making soft core porn movies in the 80 ' s to having his own show and being a dick liberal .,O O O O B-person O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+976,Otaku here and I heard Spice from shokugeki no Souma ! ! ! !,O O O O O B-person O B-creative-work I-creative-work I-creative-work O O O O,0 0 0 0 0 9 0 3 4 4 0 0 0 0
+977,0 : 17 what ' s lena paul doing there ?,O O O O O O B-person I-person O O O,0 0 0 0 0 0 9 10 0 0 0
+978,you should summon ldshadowlady aka Lizzie and you should bring aphmau - Senpai,O O O B-person O B-person O O O O B-person I-person I-person,0 0 0 9 0 9 0 0 0 0 9 10 10
+979,I know it ' s a weird thing to say but your lips are beautiful . your natural lip color is literally THE BEST ! aaanyway love you < 3,O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+980,Did anyone notice that the picture to the top right of links head always changes to fit the episode .,O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+981,Do n ' t forget that her sentences does n ' t end with [ unintelligible ],O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+982,Seriously just reading these comments show how disgusting humans can be . Thank you Jaclyn for looking past the bullshit and staying strong ❤ ️,O O O O O O O O O O O O O O B-person O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0
+983,Superior white people - Truly a gift to all mankind .,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+984,The Nokia 888 looks fake,O B-product I-product O O,0 11 12 0 0
+985,baironpuria fan billa da,B-person O O O,9 0 0 0
+986,think hoopa spawns on the 3 rd room,O O O O O O O O,0 0 0 0 0 0 0 0
+987,how the fuck does elton afford that mansion,O O O O B-person O O O,0 0 0 0 9 0 0 0
+988,There was intent to cross check . It was just the fact that Crosby went down that was the accident .,O O O O O O O O O O O O O B-person O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0
+989,Resonance of Fate ( End of Eternity ) is the only good game . Literally the only good game ever made .,B-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work I-creative-work O O O O O O O O O O O O O O,3 4 4 4 4 4 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+990,S E X Y C H I L D R E N,O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0
+991,1 : 15 It ' s Polish and it means RollerCoaster,O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0
+992,"Lily I love your videos , you are amazing ! !",B-person O O O O O O O O O O,9 0 0 0 0 0 0 0 0 0 0
+993,Am I the only one who still sees Shawn has an innocent little bean who I just want to wrap in a blanket and protect ? ? ? Ugh .,O O O O O O O O B-person O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+994,hit like if u think its like a hollywood teaser . . . .,O O O O O O O O B-location O O O O O,0 0 0 0 0 0 0 0 7 0 0 0 0 0
+995,How many Boom Counts in this Video ?,O O O O O O O O,0 0 0 0 0 0 0 0
+996,Get gased and and cremated,O O O O O,0 0 0 0 0
+997,Tebogo is cute . . .,B-person O O O O O,9 0 0 0 0 0
+998,"call us "" martians "" cause your last name is martin lmao",O O O O O O O O O O B-person O,0 0 0 0 0 0 0 0 0 0 9 0
+999,This was . . . funny ? Billy O ' cuntface did to comedy what AIDS did to niggers and queers,O O O O O O O B-person I-person O O O O O O O O O O O O,0 0 0 0 0 0 0 9 10 0 0 0 0 0 0 0 0 0 0 0 0
+1000,Mauro started commentating for Boxing and no more smackdown ?,B-person O O O O O O O B-creative-work O,9 0 0 0 0 0 0 0 3 0
+1001,At 0 : 14 I swear I saw a Starbucks . THEY ' RE EVERYWHERE ! ! ! ! !,O O O O O O O O O B-corporation O O O O O O O O O O,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+1002,you sorted that Amos thing mom,O O O B-person O O,0 0 0 9 0 0
+1003,He used chi blast to drop that old man . ( that or he was tripped by the invisible man ) . Then proceeded to sandwich his leg and throw a barrage of squishing sounds to his ears . Social security has never sounded so good !,O O O O O O O O O O O O O O O O O B-person I-person I-person O O O O O O O O O O O O O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 10 10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1004,your sarcasm is goals : D : D,O O O O O O O O,0 0 0 0 0 0 0 0
+1005,I HATE THIS I HATE THIS I HATE THIS OMG I FEEL SO AWKWARD,O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1006,For education . Lol yeah like my dads gonna spend £ 999 . . .,O O O O O O O O O O O O O O O,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1007,excellent poem Dubbz﻿,O O B-person,0 0 9
+1008,This guy needs his own show on Discivery Channel !,O O O O O O O B-corporation I-corporation O,0 0 0 0 0 0 0 1 2 0

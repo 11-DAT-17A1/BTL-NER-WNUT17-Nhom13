@@ -1,0 +1,22 @@
+,Train,Dev
+câu,3394.0,1009.0
+token,62730.0,15733.0
+entity,1975.0,836.0
+% token O,94.96253786067273,92.0549164177207
+độ dài TB,18.482616381850324,15.592666005946482
+độ dài max,41.0,82.0
+% entity unseen (so với Train),,96.29186602870813
+% token OOV,,13.652831627788725
+% token OOV trong entity,,56.00000000000001
+% token entity viết thường,11.58227848101266,28.4
+#@mention (nguyên vẹn),1950.0,0.0
+#URL (nguyên vẹn),958.0,0.0
+#hashtag (nguyên vẹn),826.0,0.0
+#ký hiệu @ / # đứng riêng,34.0,28.0
+#mảnh URL (http/https/www đứng riêng),5.0,6.0
+#corporation,221.0,34.0
+#creative-work,140.0,105.0
+#group,264.0,39.0
+#location,548.0,74.0
+#person,660.0,470.0
+#product,142.0,114.0

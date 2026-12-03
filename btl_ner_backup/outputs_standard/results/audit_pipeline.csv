@@ -1,0 +1,35 @@
+kiểm tra,kết quả,chi tiết
+Train: độ dài câu == độ dài nhãn ở mọi câu,OK,"3394 câu, 62,730 token"
+"Train: không có câu rỗng, token rỗng hay chỉ-khoảng-trắng",OK,
+Train: nhãn hợp lệ (O hoặc B-/I- + một trong 6 loại),OK,
+Train: không có nhãn I- mồ côi (I-x không theo sau B-x/I-x),OK,0 trường hợp
+Train: số span (get_spans) == số nhãn B-,OK,1975 entity
+Train: IOB2 → BIOES → IOB2 trả lại đúng nhãn gốc,OK,
+Train: mã hóa iob2 giữ đúng độ dài (từ/ký tự/casing/shape/nhãn),OK,
+Train: giải mã nhãn iob2 từ id trả lại nhãn gốc,OK,
+Train: mã hóa bioes giữ đúng độ dài (từ/ký tự/casing/shape/nhãn),OK,
+Train: giải mã nhãn bioes từ id trả lại nhãn gốc,OK,
+"Train: mọi chỉ số nằm trong từ điển (từ < 9717, ký tự < 95, shape < 414)",OK,
+Dev: độ dài câu == độ dài nhãn ở mọi câu,OK,"1009 câu, 15,733 token"
+"Dev: không có câu rỗng, token rỗng hay chỉ-khoảng-trắng",OK,
+Dev: nhãn hợp lệ (O hoặc B-/I- + một trong 6 loại),OK,
+Dev: không có nhãn I- mồ côi (I-x không theo sau B-x/I-x),OK,0 trường hợp
+Dev: số span (get_spans) == số nhãn B-,OK,836 entity
+Dev: IOB2 → BIOES → IOB2 trả lại đúng nhãn gốc,OK,
+Dev: mã hóa iob2 giữ đúng độ dài (từ/ký tự/casing/shape/nhãn),OK,
+Dev: giải mã nhãn iob2 từ id trả lại nhãn gốc,OK,
+Dev: mã hóa bioes giữ đúng độ dài (từ/ký tự/casing/shape/nhãn),OK,
+Dev: giải mã nhãn bioes từ id trả lại nhãn gốc,OK,
+"Dev: mọi chỉ số nằm trong từ điển (từ < 9717, ký tự < 95, shape < 414)",OK,
+Vocab từ == tập từ của Train (không rò rỉ từ Dev),OK,"9,715 từ Train; 1,611 từ chỉ có ở Dev → <UNK>"
+Mọi từ chỉ có ở Dev được mã hóa thành <UNK>,OK,
+Tập ký tự của vocab == ký tự xuất hiện ở Train,OK,
+Không có câu Dev trùng nguyên văn câu Train,OK,0 câu trùng
+augmentation không sửa dữ liệu gốc tại chỗ,OK,
+augmentation: độ dài token == độ dài nhãn,OK,
+augmentation: nhãn vẫn là IOB2 hợp lệ và số entity không đổi (hoán đổi giữ nguyên số span),OK,
+augmentation: loại của từng span giữ nguyên (chỉ đổi nội dung),OK,
+augmentation: không tạo token rỗng,OK,
+augmentation thật sự biến đổi dữ liệu (không phải no-op),OK,271/300 câu bị đổi ở cấu hình thử
+augmentation: pool rỗng ({}) KHÔNG bị thay thầm lặng bằng ENT_POOL (cờ aug_swap bật nhưng không có gì để đổi),OK,
+CRF IOB2: cấm O → I-x và cấm câu bắt đầu bằng I-x,OK,

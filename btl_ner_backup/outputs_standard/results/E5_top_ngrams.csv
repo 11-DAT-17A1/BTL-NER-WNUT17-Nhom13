@@ -1,0 +1,10 @@
+kernel,filter,n-gram kích hoạt mạnh nhất
+2,11,"ag, ng, oE, ug, og, OE, aM, HE"
+2,25,"TN, UN, TB, FB, UB, AN, TY, TM"
+2,10,"AB, tB, RB, AU, AR, TB, yC, RU"
+3,17,"HUr, NUA, JUS, BBQ, ELA, JUC, Urb, ELV"
+3,23,"UMa, UKI, UGA, UMA, UFl, UGH, DJi, UM"
+3,20,"DJi, LMa, Kad, Kag, Kah, Kam, Kan, Kar"
+4,24,"Kan, Kans, Kany, Kaga, dvan, jan, janu, jang"
+4,18,"GUYS, SUCK, MUFC, HURS, CBHS, SUPA, CANS, SAYS"
+4,19,"Unni, HUrr, Unsu, Unsp, Unre, Run, Runa, Rund"

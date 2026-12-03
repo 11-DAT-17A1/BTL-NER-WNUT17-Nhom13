@@ -1,0 +1,12 @@
+,Train (/1000),Dev (/1000)
+@mention,31.1,0.0
+#hashtag,13.2,0.0
+URL,15.3,0.0
+emoji,0.0,9.1
+có chữ số,49.8,14.9
+toàn chữ HOA (≥2 ký tự),43.9,21.9
+"kéo dài ký tự (vd. ""loooove"")",2.3,2.2
+ký tự ngoài ASCII,0.0,10.0
+chỉ dấu câu / ký hiệu,131.7,175.3
+câu bắt đầu bằng chữ thường,95.8,181.4
+câu không kết thúc bằng . ! ?,737.8,576.8

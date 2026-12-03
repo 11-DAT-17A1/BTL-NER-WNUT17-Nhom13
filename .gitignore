@@ -1,0 +1,15 @@
+@"
+~`$*
+_ban_goc_truoc_kiem_dinh/
+FINAL_AUDIT_REPORT.md
+.ipynb_checkpoints/
+__pycache__/
+desktop.ini
+Thumbs.db
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+"@ | Out-File -Encoding utf8 .gitignore

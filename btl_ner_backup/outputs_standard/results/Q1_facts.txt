@@ -1,0 +1,27 @@
+[E1] F1 Dev M1 − B3: +10.06 (CI95 [+7.32,+12.90], p=0.001)
+[E1] F1 Dev M1 − B3pm (khớp tham số): +9.50 (CI95 [+6.70,+12.41], p=0.001)
+[E1] F1 Dev M1 − B4 (shape thủ công): +3.10 (CI95 [+1.15,+5.08], p=0.004)
+[E2] M1−B3 trên tầng OOV 'all-OOV' (n=468): ΔF1=+21.98 [+17.72, +26.35] p=0.001
+[E2] M1−B3 trên tầng OOV 'in-vocab' (n=221): ΔF1=-1.99 [-4.98, +0.96] p=0.194
+[E2] M1−B3 trên tầng OOV 'partial-OOV' (n=147): ΔF1=+9.07 [+3.83, +14.80] p=0.002
+[E2] M1−B3 loại 'corporation' (n=34): ΔF1=+1.52 [+0.00, +3.87] p=0.277
+[E2] M1−B3 loại 'creative-work' (n=105): ΔF1=+3.02 [-0.11, +7.49] p=0.09
+[E2] M1−B3 loại 'group' (n=39): ΔF1=+1.19 [-2.20, +5.49] p=0.62
+[E2] M1−B3 loại 'location' (n=74): ΔF1=+12.15 [+2.21, +21.38] p=0.018
+[E2] M1−B3 loại 'person' (n=470): ΔF1=+13.06 [+9.07, +17.30] p=0.001
+[E2] M1−B3 loại 'product' (n=114): ΔF1=-1.62 [-4.53, +0.99] p=0.287
+[E3] swap_unseen: 14.1 (-3.9) vs M1 26.1 (-2.0); lower_ent: 18.0 (+0.0) vs M1 15.9 (-12.1); upper_ent: 18.0 (+0.0) vs M1 21.3 (-6.8); lower_all: 18.0 (+0.0) vs M1 16.7 (-11.3); noise_ent: 9.8 (-8.1) vs M1 21.8 (-6.2); noise_all: 15.9 (-2.1) vs M1 26.9 (-1.1)   (B3 vs M1)
+[E4] (cùng số bước cập nhật) chênh F1 (M1−B3) theo tỉ lệ dữ liệu: 0.25: +13.13, 0.5: +13.19, 0.75: +11.06, 1.0: +9.52
+[E4] (cùng số epoch) chênh F1 (M1−B3) theo tỉ lệ dữ liệu: 0.25: +4.03, 0.5: +6.92, 0.75: +9.97, 1.0: +9.52
+[E7] M1 − B3, có augmentation (HPO chọn): +10.19 (CI95 [+7.48,+13.13])
+[E7] M1 − B3, không augmentation: +9.23 (CI95 [+6.16,+12.58])
+[E7] M1 − B4, có augmentation (HPO chọn): +3.36 (CI95 [+1.03,+5.68])
+[E7] M1 − B4, không augmentation: +2.43 (CI95 [+0.48,+4.48])
+[E4b] CV-Train, ΔF1 (M1−B3) theo nhóm: rare (1x): +4.29, seen (>=2x): +2.63, unseen: +11.73
+[E5] M1: tắt char làm F1 28.0 → 11.1; recall all-OOV 13.8 → 0.0
+[E5] M2: tắt char làm F1 28.8 → 14.5; recall all-OOV 14.2 → 0.0
+[E5] Mstar: tắt char làm F1 30.5 → 13.4; recall all-OOV 16.9 → 0.1
+[E6] sau hiệu chỉnh recall (cross-fit) M1 − B3: ΔF1 +10.06 → +13.42 [+10.54, +16.41]
+[E6] sau hiệu chỉnh recall (cross-fit) M1 − B3pm: ΔF1 +9.50 → +12.27 [+9.25, +15.39]
+[E6] sau hiệu chỉnh recall (cross-fit) M1 − B4: ΔF1 +3.10 → +2.37 [+0.41, +4.28]
+[E6] sau hiệu chỉnh recall (cross-fit) Mstar − B4: ΔF1 +5.59 → +3.68 [+1.70, +5.64]

@@ -1,0 +1,5 @@
+cặp,công thức huấn luyện,ΔF1,CI95,p
+M1 − B3,có augmentation (HPO chọn),+10.19,"[+7.48, +13.13]",0.001
+M1 − B3,không augmentation,+9.23,"[+6.16, +12.58]",0.001
+M1 − B4,có augmentation (HPO chọn),+3.36,"[+1.03, +5.68]",0.006
+M1 − B4,không augmentation,+2.43,"[+0.48, +4.48]",0.014
